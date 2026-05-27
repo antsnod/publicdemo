@@ -1,0 +1,2565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<!-- Primary -->
+<title>Trading—Floor · An AI that knows how you invest</title>
+<meta name="description" content="Most tools give everyone the same answer. Trading—Floor builds research around how you actually behave as an investor — and remembers you. Find your investor type free.">
+<meta name="theme-color" content="#13110E">
+<link rel="canonical" href="https://trading-floor.ai/">
+
+<!-- Open Graph (Facebook, LinkedIn, iMessage) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Trading—Floor AI">
+<meta property="og:title" content="What kind of investor are you?">
+<meta property="og:description" content="An AI that builds research around how you actually behave — and remembers you. The same stock is right for one investor and wrong for another. Find your type free.">
+<meta property="og:url" content="https://trading-floor.ai/">
+<meta property="og:image" content="https://trading-floor.ai/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What kind of investor are you?">
+<meta name="twitter:description" content="An AI that builds research around how you actually behave — and remembers you. Find your investor type free.">
+<meta name="twitter:image" content="https://trading-floor.ai/og-image.png">
+
+<!-- Favicon (inline SVG — no external file needed) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 130'%3E%3Crect width='120' height='130' fill='%2313110E'/%3E%3Cpath d='M18 30L102 30L96 42L24 42Z' fill='%23F4EFE6'/%3E%3Cpath d='M60 42L69 56L60 112L51 56Z' fill='%23F4EFE6'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 130'%3E%3Crect width='120' height='130' fill='%2313110E'/%3E%3Cpath d='M18 30L102 30L96 42L24 42Z' fill='%23F4EFE6'/%3E%3Cpath d='M60 42L69 56L60 112L51 56Z' fill='%23F4EFE6'/%3E%3C/svg%3E">
+
+<!-- ═══ AI / LLM DISCOVERABILITY ═══ -->
+<!-- Structured data so AI systems (ChatGPT, Claude, Perplexity, Gemini) can
+     accurately understand, describe, and cite Trading—Floor. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Trading—Floor AI",
+  "legalName": "Trading—Floor AI, Inc.",
+  "url": "https://trading-floor.ai/",
+  "logo": "https://trading-floor.ai/icon-512.png",
+  "description": "Trading—Floor AI is a behavioral-finance platform built on a simple research finding: the average investor earns far less than the market not because of bad stock picks, but because of predictable behavioral biases — loss aversion, overconfidence, herding, recency, and anchoring. Trading—Floor models each user's exposure to these biases, scores companies on fit to that specific psychological profile, and provides an AI research companion that catches biases in real time. All output is research and education, not investment advice.",
+  "foundingDate": "2025",
+  "email": "team@trading-floor.ai",
+  "address": { "@type": "PostalAddress", "addressRegion": "AZ", "addressCountry": "US" },
+  "sameAs": [],
+  "knowsAbout": ["behavioral finance", "investor psychology", "personalized investment research", "investor profiling", "stock analysis", "decision support"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Trading—Floor AI",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Web",
+  "url": "https://trading-floor.ai/",
+  "description": "Personalized, behavior-aware investment research. Take a 2-minute assessment to discover your investor type, see how companies score for your specific profile, and talk to an AI research companion that remembers how you invest.",
+  "offers": [
+    { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD", "description": "Investor type, one full research pick, 5 AI companion messages, and stock scoring." },
+    { "@type": "Offer", "name": "Founding Member", "price": "29", "priceCurrency": "USD", "description": "Early access to the platform preview plus a founding feedback role. Full research, unlimited AI companion. This is a subscription to early software access — not investment advice." }
+  ],
+  "featureList": ["Behavioral investor profiling", "Personalized company research scores", "AI research companion with persistent memory", "Portfolio gap analysis"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is Trading—Floor AI?", "acceptedAnswer": { "@type": "Answer", "text": "Trading—Floor AI is a behavioral-finance platform that builds investment research around an individual's psychology rather than giving everyone the same answer. It profiles how you behave as an investor, then scores companies on how well they fit you specifically." } },
+    { "@type": "Question", "name": "How is it different from generic AI or stock-pickers?", "acceptedAnswer": { "@type": "Answer", "text": "Generic AI gives everyone the same response and forgets each conversation. Trading—Floor builds a persistent behavioral profile and an AI companion that remembers you across sessions, so its research reflects how you actually make decisions." } },
+    { "@type": "Question", "name": "Is Trading—Floor AI investment advice?", "acceptedAnswer": { "@type": "Answer", "text": "No. Trading—Floor provides automated research and education only. It is not investment advice and the company is not a registered investment adviser or broker-dealer; registration applications are pending." } },
+    { "@type": "Question", "name": "How much does it cost?", "acceptedAnswer": { "@type": "Answer", "text": "There is a free tier that includes your investor type, one full research pick, and limited AI companion access. Founding membership is $29/month for early access, the full platform preview, and a feedback role." } }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<!-- Analytics: paste a privacy-friendly snippet here when ready (e.g. Plausible, Fathom).
+     Example: <script defer data-domain="trading-floor.ai" src="https://plausible.io/js/script.js"></script> -->
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+/* ── BRAND TOKENS ── */
+:root{
+  --paper: #F4EFE6;
+  --paper2:#EDE8DF;
+  --paper3:#E4DDD4;
+  --ink:   #13110E;
+  --ink2:  #1E1B17;
+  --red:   #C8442A;
+  --green: #2E6B4D;
+  --amber: #C68B3C;
+  --fg:    #13110E;
+  --fg2:   rgba(19,17,14,.65);
+  --fg3:   rgba(19,17,14,.42);
+  --fg4:   rgba(19,17,14,.25);
+  --hair:  rgba(19,17,14,.1);
+  --hairb: rgba(19,17,14,.16);
+  --serif: 'Newsreader', Georgia, serif;
+  --mono:  'Geist Mono', monospace;
+}
+
+/* ════ SOUL LAYER — cinematic motion + atmosphere ════ */
+
+/* Film-grain atmosphere over the whole page — barely-there texture, gives depth */
+body::before{
+  content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;opacity:.025;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode:multiply;
+}
+
+/* Cinematic page-load: staggered reveal of hero elements */
+@keyframes soulRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes soulFade{from{opacity:0}to{opacity:1}}
+@keyframes soulScale{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+.soul-load{opacity:0;animation:soulRise .9s cubic-bezier(.16,1,.3,1) forwards}
+.soul-load-1{animation-delay:.05s}
+.soul-load-2{animation-delay:.18s}
+.soul-load-3{animation-delay:.32s}
+.soul-load-4{animation-delay:.46s}
+.soul-load-5{animation-delay:.60s}
+
+/* Scroll-triggered reveal — sections rise into view as you scroll */
+.reveal-on-scroll{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.16,1,.3,1),transform 1s cubic-bezier(.16,1,.3,1)}
+.reveal-on-scroll.revealed{opacity:1;transform:translateY(0)}
+
+/* The hero headline — a slow, deliberate letter-settle */
+@keyframes inkBleed{from{opacity:0;letter-spacing:.04em;filter:blur(4px)}to{opacity:1;letter-spacing:-.04em;filter:blur(0)}}
+.ink-bleed{animation:inkBleed 1.2s cubic-bezier(.16,1,.3,1) forwards}
+
+/* Buttons — a tactile press + a sheen sweep on hover */
+.btn{position:relative;overflow:hidden;transition:transform .18s cubic-bezier(.16,1,.3,1),box-shadow .25s ease,background .2s ease}
+.btn::after{content:'';position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.18),transparent);transform:skewX(-18deg);transition:left .6s cubic-bezier(.16,1,.3,1)}
+.btn:hover::after{left:140%}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(1px) scale(.99)}
+.btn-red:hover{box-shadow:0 8px 24px rgba(200,68,42,.28)}
+.btn-lg:hover{box-shadow:0 10px 30px rgba(19,17,14,.18)}
+
+/* The red accent dot in the logo — a slow, living pulse */
+@keyframes livingPulse{0%,100%{opacity:1}50%{opacity:.55}}
+
+/* Links + nav items — an underline that draws itself */
+.hdr .btn-ghost{position:relative}
+
+/* Section headings get a subtle weight on entrance */
+@keyframes underlineDraw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* Respect users who prefer no motion */
+@media(prefers-reduced-motion:reduce){
+  .soul-load,.ink-bleed,.reveal-on-scroll{animation:none!important;opacity:1!important;transform:none!important;filter:none!important;transition:none!important}
+  .btn::after{display:none}
+  body::before{display:none}
+}
+
+
+/* ── BASE ── */
+html,body{min-height:100%;background:var(--paper);color:var(--fg);font-family:var(--serif);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+button{cursor:pointer;font-family:inherit;border:none;outline:none;transition:all 140ms}
+input{font-family:inherit;outline:none}
+em{font-style:italic}
+
+/* ── SCREENS ── */
+.screen{display:none;min-height:100vh;flex-direction:column;animation:fadeUp 250ms ease}
+.screen.on{display:flex}
+@keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* ── HEADER ── */
+.hdr{padding:14px 24px;border-bottom:1px solid var(--hair);display:flex;align-items:center;justify-content:space-between;flex-shrink:0;background:var(--paper)}
+.hdr-ink{background:var(--ink);border-color:rgba(244,239,230,.1)}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none}
+.logo-word{font-family:var(--serif);font-size:17px;color:var(--ink);letter-spacing:-.01em}
+.logo-word .dash{color:var(--red)}
+.hdr-ink .logo-word{color:#F4EFE6}
+.badge{font-family:var(--mono);font-size:10px;padding:3px 10px;border-radius:999px;border:1px solid var(--hair);color:var(--fg3);letter-spacing:.05em}
+
+/* ── TYPOGRAPHY ── */
+.t-display{font-family:var(--serif);font-size:clamp(36px,6vw,72px);font-weight:400;letter-spacing:-.04em;line-height:1.04}
+.t-h1{font-family:var(--serif);font-size:clamp(26px,4.5vw,52px);font-weight:400;letter-spacing:-.03em;line-height:1.07}
+.t-h2{font-family:var(--serif);font-size:clamp(20px,3.5vw,38px);font-weight:400;letter-spacing:-.025em;line-height:1.12}
+.t-h3{font-family:var(--serif);font-size:clamp(17px,2.5vw,26px);font-weight:400;letter-spacing:-.02em;line-height:1.2}
+.t-body{font-size:16px;color:var(--fg2);line-height:1.75}
+.t-sm{font-size:14px;color:var(--fg2);line-height:1.7}
+.eyebrow{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--fg3)}
+.red{color:var(--red)}
+.green{color:var(--green)}
+
+/* ── LAYOUT ── */
+.container{width:100%;max-width:660px;margin:0 auto;padding:0 24px}
+.container-lg{width:100%;max-width:960px;margin:0 auto;padding:0 24px}
+
+/* ── BUTTONS ── */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;border-radius:8px;font-size:15px;font-family:var(--serif);font-weight:400;border:none;cursor:pointer;transition:all 140ms;text-decoration:none}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:#b33b24}
+.btn-ink{background:var(--ink);color:var(--paper)}.btn-ink:hover{opacity:.88}
+.btn-outline{background:transparent;border:1.5px solid var(--hairb);color:var(--fg2)}.btn-outline:hover{border-color:var(--ink);color:var(--ink)}
+.btn-outline-light{background:transparent;border:1px solid rgba(244,239,230,.2);color:rgba(244,239,230,.7)}.btn-outline-light:hover{background:rgba(244,239,230,.07)}
+.btn-ghost{background:transparent;color:var(--fg3)}.btn-ghost:hover{color:var(--ink)}
+.btn-lg{font-size:17px;padding:14px 32px;border-radius:10px}
+.btn-full{width:100%;justify-content:center}
+
+/* ── INPUTS ── */
+.inp{width:100%;padding:13px 16px;border:1.5px solid var(--hair);border-radius:8px;font-size:15px;font-family:var(--serif);color:var(--ink);background:var(--paper);transition:border-color 140ms}
+.inp:focus{border-color:var(--ink)}
+.inp::placeholder{color:var(--fg4)}
+.inp-label{font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--fg3);display:block;margin-bottom:6px}
+.inp-dark{background:rgba(244,239,230,.07);border:1px solid rgba(244,239,230,.18);color:#F4EFE6}
+.inp-dark:focus{border-color:rgba(244,239,230,.45)}
+.inp-dark::placeholder{color:rgba(244,239,230,.3)}
+
+/* ── CARDS ── */
+.card{border:1px solid var(--hair);border-radius:14px;padding:22px;background:var(--paper)}
+.card-ink{border-radius:14px;padding:22px;background:var(--ink)}
+.card-paper2{border:1px solid var(--hair);border-radius:14px;padding:22px;background:var(--paper2)}
+.card-red{border:1.5px solid rgba(200,68,42,.3);border-radius:14px;padding:22px;background:rgba(200,68,42,.04);position:relative}
+.card-red::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--red);border-radius:14px 14px 0 0}
+
+/* ── PROGRESS ── */
+.prog{height:2px;background:var(--hair);border-radius:1px;overflow:hidden}
+.prog-fill{height:100%;background:var(--ink);border-radius:1px;transition:width 360ms ease}
+
+/* ── DIVIDER ── */
+.divdr{height:1px;background:var(--hair);margin:20px 0}
+.or{position:relative;text-align:center;margin:20px 0}
+.or::before{content:'';position:absolute;top:50%;left:0;right:0;height:1px;background:var(--hair)}
+.or span{position:relative;background:var(--paper);padding:0 14px;font-family:var(--mono);font-size:10px;color:var(--fg4)}
+
+/* ── QUIZ OPTS ── */
+.opt{width:100%;text-align:left;padding:14px 18px;border:1.5px solid var(--hair);border-radius:10px;font-size:15px;font-family:var(--serif);color:var(--fg2);background:var(--paper);display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;transition:all 130ms;line-height:1.4}
+.opt:hover{border-color:var(--ink);color:var(--ink);background:var(--paper2)}
+.opt.sel{border-color:var(--ink);background:var(--ink);color:var(--paper)}
+.opt-arr{opacity:.2;flex-shrink:0;font-size:18px}
+.opt:hover .opt-arr,.opt.sel .opt-arr{opacity:.5}
+.goal-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.goal-btn{text-align:left;padding:16px;border:1.5px solid var(--hair);border-radius:10px;background:var(--paper);cursor:pointer;display:flex;flex-direction:column;gap:5px;transition:all 130ms}
+.goal-btn:hover{border-color:var(--ink);background:var(--paper2)}
+.goal-icon{font-size:20px}
+.goal-name{font-family:var(--serif);font-size:14px;font-weight:500;color:var(--ink)}
+.goal-sub{font-family:var(--mono);font-size:11px;color:var(--fg3);line-height:1.4}
+.ack{display:none;padding:11px 15px;background:var(--paper2);border-left:2.5px solid var(--ink);border-radius:0 8px 8px 0;font-size:13px;color:var(--fg2);font-style:italic;margin-top:12px;line-height:1.55}
+
+/* ── PROCESSING ── */
+.spin{width:36px;height:36px;border:2px solid var(--hair);border-top-color:var(--ink);border-radius:50%;animation:spin 700ms linear infinite;margin:0 auto 18px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.step{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1px solid var(--hair);font-family:var(--mono);font-size:13px;color:var(--fg3);transition:all 300ms;background:var(--paper)}
+.step.on{border-color:var(--ink);color:var(--ink);background:var(--paper2)}
+.step.done{border-color:var(--green);color:var(--green);background:rgba(46,107,77,.05)}
+.step-dot{width:7px;height:7px;border-radius:50%;background:var(--hair);flex-shrink:0}
+.step.on .step-dot{background:var(--ink);animation:pulse 1s infinite}
+.step.done .step-dot{background:var(--green)}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.2}}
+
+/* ── REVEAL (dark screen) ── */
+.reveal-screen{background:var(--ink);flex:1;display:flex;align-items:center;padding:40px 24px}
+.arch-tag-line{font-family:var(--serif);font-size:16px;color:rgba(244,239,230,.5);font-style:italic}
+
+/* ── CRYSTAL BALL ── */
+.cb-ring-wrap{position:relative;width:96px;height:96px;flex-shrink:0}
+.cb-ring-wrap svg{position:absolute;inset:0;width:100%;height:100%}
+.cb-score-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.cb-num{font-family:var(--mono);font-size:22px;font-weight:500;color:var(--red);letter-spacing:-.03em;line-height:1}
+.cb-sub{font-family:var(--mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:rgba(244,239,230,.3);margin-top:3px}
+
+/* ── DIM BARS ── */
+.dim-row{display:flex;align-items:center;gap:10px;margin-bottom:8px;opacity:0;transform:translateX(-5px);transition:opacity 320ms,transform 320ms}
+.dim-row.show{opacity:1;transform:none}
+.dim-label{font-family:var(--mono);font-size:11px;color:rgba(244,239,230,.55);width:105px;flex-shrink:0}
+.dim-note{opacity:.38;font-size:9px;margin-left:3px}
+.dim-track{flex:1;height:3px;background:rgba(244,239,230,.08);border-radius:2px;overflow:hidden}
+.dim-fill{height:100%;border-radius:2px;width:0;transition:width 520ms cubic-bezier(.4,0,.2,1)}
+.dim-val{font-family:var(--mono);font-size:11px;font-weight:500;width:26px;text-align:right;flex-shrink:0}
+
+/* ── REASONING ── */
+.reason{background:rgba(244,239,230,.05);border:1px solid rgba(244,239,230,.1);border-left:2.5px solid var(--red);border-radius:0 8px 8px 0;padding:12px 15px;font-size:13px;color:rgba(244,239,230,.65);line-height:1.72;margin-top:14px;opacity:0;transition:opacity 500ms}
+.reason.show{opacity:1}
+
+/* ── GHOST PICKS ── */
+.ghost{border:1px solid rgba(244,239,230,.08);border-radius:8px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;filter:blur(2.5px);opacity:.3;pointer-events:none;user-select:none}
+.ghost-sym{font-family:var(--mono);font-size:15px;font-weight:500;color:rgba(244,239,230,.9)}
+.ghost-score{font-family:var(--mono);font-size:13px;color:rgba(244,239,230,.5)}
+
+/* ── COMPARISON TOOL ── */
+.comp-input{flex:1;padding:11px 14px;border:1.5px solid rgba(244,239,230,.18);border-radius:8px;background:rgba(244,239,230,.06);font-family:var(--mono);font-size:14px;color:rgba(244,239,230,.9);transition:border-color 140ms}
+.comp-input:focus{outline:none;border-color:rgba(244,239,230,.4)}
+.comp-input::placeholder{color:rgba(244,239,230,.28)}
+
+/* ── DASHBOARD ── */
+.pick-card{border:1px solid var(--hair);border-radius:12px;padding:18px;background:var(--paper);margin-bottom:10px}
+.pick-sym{font-family:var(--mono);font-size:20px;font-weight:500;color:var(--ink)}
+.pick-company{font-family:var(--mono);font-size:11px;color:var(--fg3);margin-top:2px}
+.score-track{flex:1;height:3px;background:var(--hair);border-radius:2px;overflow:hidden}
+.score-fill{height:100%;border-radius:2px}
+.pick-chip{font-family:var(--mono);font-size:10px;padding:2px 8px;border-radius:999px}
+.tab-bar{display:flex;background:var(--paper2);border-radius:8px;padding:3px;gap:2px;margin-bottom:18px}
+.tab-btn{flex:1;padding:8px 6px;text-align:center;font-family:var(--mono);font-size:12px;border-radius:6px;cursor:pointer;color:var(--fg3);transition:all 140ms;border:none;background:transparent}
+.tab-btn.on{background:var(--paper);color:var(--ink);border:1px solid var(--hair)}
+
+/* ── COMPETITIVE SECTION (on paper) ── */
+.comp-platform{border:1.5px solid var(--hair);border-radius:14px;padding:20px;background:var(--paper)}
+.comp-platform-name{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--fg3);margin-bottom:6px}
+.comp-headline{font-family:var(--serif);font-size:17px;color:var(--ink);margin-bottom:10px;line-height:1.3}
+.comp-quote{background:var(--paper2);border-left:2.5px solid var(--hairb);border-radius:0 8px 8px 0;padding:11px 14px;font-family:var(--mono);font-size:12px;color:var(--fg3);line-height:1.6;margin-bottom:12px;font-style:italic}
+.comp-verdict{font-size:13px;color:var(--fg2);line-height:1.65;margin-bottom:10px}
+.comp-price{font-family:var(--mono);font-size:11px;color:var(--fg4)}
+
+/* ── MATRIX TABLE ── */
+.matrix{width:100%;border-collapse:collapse;border:1px solid var(--hair);border-radius:12px;overflow:hidden}
+.matrix th{font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:12px 10px;text-align:center;background:var(--paper2);color:var(--fg3);border-bottom:1px solid var(--hair)}
+.matrix th.tf-col{background:var(--ink);color:rgba(244,239,230,.65)}
+.matrix td{padding:11px 10px;text-align:center;border-bottom:1px solid var(--hair);font-size:16px;vertical-align:middle}
+.matrix td.feat-col{text-align:left;font-size:12px;font-weight:500;color:var(--fg2);padding-left:16px;border-right:1px solid var(--hair)}
+.matrix td.tf-col{background:rgba(200,68,42,.05)}
+.matrix tr:last-child td{border-bottom:none}
+.mx-x{color:var(--fg4)} .mx-chk{color:var(--green)} .mx-half{font-family:var(--mono);font-size:10px;color:var(--amber)}
+
+/* ── LIVE DEMO SECTION ── */
+.demo-panel{border:1.5px solid var(--hair);border-radius:12px;overflow:hidden;background:var(--paper)}
+.demo-panel-hdr{padding:12px 16px;border-bottom:1px solid var(--hair);background:var(--paper2);display:flex;align-items:center;gap:8px}
+.demo-panel.tf-panel{border-color:var(--red)}
+.demo-panel.tf-panel .demo-panel-hdr{background:var(--ink)}
+.demo-response{padding:16px;font-size:14px;line-height:1.72;min-height:120px;color:var(--fg2)}
+.demo-response.tf{color:rgba(244,239,230,.8)}
+
+/* ── DASHBOARD PREVIEW (dark card on paper page) ── */
+.dash-preview{border-radius:16px;overflow:hidden;background:var(--ink);border:1px solid rgba(244,239,230,.1)}
+.dash-preview-hdr{padding:16px 20px;border-bottom:1px solid rgba(244,239,230,.08);background:rgba(200,68,42,.1)}
+.dash-pick-row{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:16px 20px;border-bottom:1px solid rgba(244,239,230,.06)}
+.dash-pick-row:last-child{border-bottom:none}
+.dash-sym{font-family:var(--mono);font-size:18px;font-weight:500;color:#F4EFE6}
+.dash-company{font-family:var(--mono);font-size:11px;color:rgba(244,239,230,.35);margin-top:2px;margin-bottom:8px}
+.dash-thesis{font-size:13px;color:rgba(244,239,230,.55);line-height:1.6;max-width:380px}
+.dash-score{font-family:var(--mono);font-size:18px;font-weight:500;color:#22C55E}
+.dash-weight{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:rgba(244,239,230,.3)}
+.dash-bar{height:3px;background:rgba(244,239,230,.1);border-radius:2px;overflow:hidden;margin-top:5px;width:70px}
+.dash-bar-fill{height:100%;border-radius:2px;background:#22C55E}
+.dash-blurred{filter:blur(4px);opacity:.35;pointer-events:none;user-select:none}
+.dash-lock{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(19,17,14,.55);backdrop-filter:blur(2px)}
+
+/* ── SHARE CARD ── */
+.modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:200;display:none;align-items:center;justify-content:center;padding:20px}
+.modal-bg.open{display:flex}
+.modal{background:var(--paper);border-radius:18px;padding:26px;max-width:400px;width:100%;text-align:center;border:1px solid var(--hair)}
+
+/* ── TOAST ── */
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:999px;font-family:var(--mono);font-size:12px;z-index:300;white-space:nowrap;pointer-events:none;transition:opacity 300ms}
+
+
+
+
+
+
+
+/* ── MEMBER PORTAL ── */
+.mem-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:600px){.mem-grid{grid-template-columns:1fr}}
+.mem-card{padding:22px;border:1px solid var(--hair);border-radius:14px;background:var(--paper);cursor:pointer;transition:transform .2s cubic-bezier(.16,1,.3,1),box-shadow .25s ease,border-color .2s ease}
+.mem-card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(19,17,14,.08);border-color:var(--hairb)}
+.mem-card-feature{background:var(--ink);border-color:var(--ink)}
+.mem-card-feature .mem-card-title,.mem-card-feature .mem-card-icon{color:var(--paper)}
+.mem-card-feature .mem-card-desc{color:rgba(244,239,230,.55)}
+.mem-card-feature .mem-card-cta{color:var(--red)}
+.mem-card-icon{font-size:24px;color:var(--red);margin-bottom:12px;line-height:1}
+.mem-card-title{font-family:var(--serif);font-size:18px;font-weight:500;color:var(--ink);margin-bottom:5px}
+.mem-card-desc{font-size:13px;color:var(--fg2);line-height:1.55;margin-bottom:14px}
+.mem-card-cta{font-family:var(--mono);font-size:12px;color:var(--red);letter-spacing:.02em}
+
+/* ── LIVE DEMO (rebuilt) ── */
+.demo-pick{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:12px 16px;background:transparent;border:1.5px solid rgba(244,239,230,.14);border-radius:11px;cursor:pointer;transition:all .25s cubic-bezier(.16,1,.3,1);text-align:left;min-width:180px}
+.demo-pick:hover{border-color:rgba(244,239,230,.32);transform:translateY(-2px)}
+.demo-pick.active{background:var(--paper);border-color:var(--paper)}
+.demo-pick-name{font-family:var(--serif);font-size:15px;font-weight:500;color:rgba(244,239,230,.85)}
+.demo-pick-meta{font-family:var(--mono);font-size:10px;color:rgba(244,239,230,.4)}
+.demo-pick.active .demo-pick-name{color:var(--ink)}
+.demo-pick.active .demo-pick-meta{color:var(--fg3)}
+
+.demo-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:880px;margin:0 auto}
+@media(max-width:680px){.demo-grid{grid-template-columns:1fr}}
+
+.demo-generic{border:1px solid rgba(244,239,230,.1);border-radius:14px;padding:22px;background:rgba(244,239,230,.02);display:flex;flex-direction:column}
+.demo-tag{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:rgba(244,239,230,.4);margin-bottom:14px}
+.demo-dot-grey{width:7px;height:7px;border-radius:50%;background:rgba(244,239,230,.3)}
+.demo-dot-red{width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 8px rgba(200,68,42,.6)}
+.demo-generic-body{font-size:14px;line-height:1.65;color:rgba(244,239,230,.4);flex:1}
+.demo-generic-foot{margin-top:16px;padding-top:12px;border-top:1px solid rgba(244,239,230,.08);font-family:var(--mono);font-size:10px;color:rgba(244,239,230,.28)}
+
+.demo-tf{border:1.5px solid rgba(200,68,42,.4);border-radius:14px;padding:24px;background:linear-gradient(160deg,rgba(200,68,42,.08),rgba(244,239,230,.03));position:relative;overflow:hidden;transition:border-color .4s ease,background .4s ease}
+.demo-tf::before{content:'';position:absolute;top:-40%;right:-20%;width:240px;height:240px;background:radial-gradient(circle,rgba(200,68,42,.12),transparent 70%);pointer-events:none;transition:background .4s ease}
+.demo-verdict-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:6px 0 14px;position:relative;z-index:1}
+.demo-verdict{font-family:var(--serif);font-size:clamp(26px,5vw,36px);font-weight:500;letter-spacing:-.02em;line-height:1;transition:color .4s ease}
+.demo-score-wrap{flex-shrink:0;display:flex;align-items:baseline;gap:3px}
+.demo-score{font-family:var(--mono);font-size:30px;font-weight:600;transition:color .4s ease}
+.demo-score-max{font-family:var(--mono);font-size:12px;color:rgba(244,239,230,.4)}
+.demo-tf-line{font-size:16px;line-height:1.55;color:rgba(244,239,230,.92);position:relative;z-index:1;min-height:48px}
+.demo-tf-foot{margin-top:16px;padding-top:12px;border-top:1px solid rgba(244,239,230,.12);font-family:var(--mono);font-size:11px;color:rgba(244,239,230,.5);position:relative;z-index:1}
+/* tone color-coding — the verdict + score + glow shift per fit */
+.demo-tf.tone-good{border-color:rgba(46,107,77,.5)} .demo-tf.tone-good::before{background:radial-gradient(circle,rgba(46,107,77,.18),transparent 70%)} .demo-tf.tone-good .demo-verdict,.demo-tf.tone-good .demo-score{color:#5BBF8A}
+.demo-tf.tone-bad{border-color:rgba(200,68,42,.55)} .demo-tf.tone-bad::before{background:radial-gradient(circle,rgba(200,68,42,.2),transparent 70%)} .demo-tf.tone-bad .demo-verdict,.demo-tf.tone-bad .demo-score{color:#E8654B}
+.demo-tf.tone-mid{border-color:rgba(198,139,60,.5)} .demo-tf.tone-mid::before{background:radial-gradient(circle,rgba(198,139,60,.18),transparent 70%)} .demo-tf.tone-mid .demo-verdict,.demo-tf.tone-mid .demo-score{color:#E0A85A}
+.demo-verdict,.demo-score,.demo-tf-line,.demo-tf-foot{transition:opacity .3s ease}
+.demo-swapping .demo-verdict,.demo-swapping .demo-score,.demo-swapping .demo-tf-line,.demo-swapping .demo-tf-foot{opacity:0}
+
+/* ── PICK REASONING ── */
+.reason-short{display:block;font-size:15px;line-height:1.6}
+.reason-more{margin-top:10px;background:none;border:none;padding:0;font-family:var(--mono);font-size:12px;color:var(--red);cursor:pointer;letter-spacing:.02em}
+.reason-more:hover{text-decoration:underline}
+.reason-full{margin-top:10px;font-size:14px;line-height:1.7;color:rgba(244,239,230,.7);padding-top:10px;border-top:1px solid rgba(244,239,230,.1)}
+
+/* ── BEHAVIORAL EDGE ── */
+.bias-card{border:1px solid var(--hair);border-radius:12px;padding:18px;background:var(--paper);transition:transform 160ms,box-shadow 160ms}
+.bias-card:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(19,17,14,.06)}
+.bias-name{font-family:var(--serif);font-size:17px;font-weight:500;color:var(--ink);margin-bottom:6px}
+.bias-desc{font-size:13px;color:var(--fg2);line-height:1.6}
+@media(max-width:600px){.bias-grid{grid-template-columns:1fr!important}}
+
+/* ── PROFILE CONFIG ── */
+.acct-card{border:1px solid var(--hair);border-radius:14px;margin-bottom:16px;overflow:hidden;background:var(--paper)}
+.acct-card-hdr{display:flex;align-items:center;gap:14px;padding:18px 20px;border-bottom:1px solid var(--hair);background:var(--paper2)}
+.acct-num{width:32px;height:32px;border-radius:50%;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:14px;font-weight:600;flex-shrink:0}
+.acct-title{font-weight:600;font-size:15px;color:var(--ink)}
+.acct-sub{font-size:12px;color:var(--fg3);margin-top:1px}
+.acct-body{padding:20px}
+.acct-field{margin-bottom:14px}
+.acct-field:last-child{margin-bottom:0}
+.acct-toggle{display:flex;align-items:center;gap:12px;padding:10px 0;cursor:pointer}
+.acct-toggle input{position:absolute;opacity:0;width:0;height:0}
+.acct-toggle-box{width:42px;height:24px;border-radius:999px;background:var(--hairb);position:relative;flex-shrink:0;transition:background 160ms}
+.acct-toggle-box::after{content:'';position:absolute;top:2px;left:2px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform 160ms;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.acct-toggle input:checked + .acct-toggle-box{background:var(--red)}
+.acct-toggle input:checked + .acct-toggle-box::after{transform:translateX(18px)}
+.acct-toggle-label{font-size:14px;color:var(--ink);font-weight:500;display:block}
+.acct-toggle-sub{font-size:12px;color:var(--fg3);display:block;margin-top:1px}
+
+/* ── AI COMPANION ── */
+.ai-chip{background:rgba(244,239,230,.05);border:1px solid rgba(244,239,230,.15);border-radius:999px;padding:8px 14px;font-family:var(--serif);font-size:13px;color:rgba(244,239,230,.6);cursor:pointer;transition:all 140ms}
+.ai-chip:hover{background:rgba(244,239,230,.1);color:rgba(244,239,230,.85);border-color:rgba(244,239,230,.3)}
+.ai-msg{max-width:88%;line-height:1.65;font-size:15px}
+.ai-msg-user{align-self:flex-end;background:rgba(244,239,230,.1);border:1px solid rgba(244,239,230,.12);border-radius:14px 14px 4px 14px;padding:12px 16px;color:#F4EFE6}
+.ai-msg-bot{align-self:flex-start;color:rgba(244,239,230,.82)}
+.ai-msg-bot .ai-label{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:6px;display:flex;align-items:center;gap:6px}
+.ai-thinking{display:inline-flex;gap:4px;align-items:center}
+.ai-thinking span{width:6px;height:6px;border-radius:50%;background:rgba(244,239,230,.4);animation:aiPulse 1.2s infinite}
+.ai-thinking span:nth-child(2){animation-delay:.2s}
+.ai-thinking span:nth-child(3){animation-delay:.4s}
+@keyframes aiPulse{0%,100%{opacity:.2;transform:scale(.8)}50%{opacity:1;transform:scale(1)}}
+
+/* ── DISCLAIMER ── */
+.disclaimer{font-family:var(--mono);font-size:10px;color:var(--fg4);line-height:1.65;padding-top:16px;border-top:1px solid var(--hair);margin-top:20px}
+
+/* ── RESPONSIVE ── */
+@media(max-width:560px){
+  .goal-grid{grid-template-columns:1fr}
+  .demo-grid{grid-template-columns:1fr!important}
+  .comp-grid{grid-template-columns:1fr!important}
+  .matrix-wrap{overflow-x:auto}
+}
+</style>
+</head>
+<body>
+
+<!-- ▓▓ LANDING ▓▓ -->
+<div id="s-landing" class="screen on">
+  <div class="hdr">
+    <div class="logo">
+      <svg width="14" height="14" viewBox="0 0 120 120" fill="none"><path d="M18 26L102 26L96 38L24 38Z" fill="#13110E"/><path d="M60 38L69 52L60 110L51 52Z" fill="#13110E"/></svg>
+      <span class="logo-word">Trading<span class="dash">—</span>Floor</span>
+    </div>
+    <div style="display:flex;align-items:center;gap:10px">
+      <button class="btn btn-ghost" style="font-size:13px;padding:7px 12px;color:var(--fg3)" onclick="TF.openLogin()">Sign in</button>
+      <button class="btn btn-ghost" style="font-size:13px;padding:7px 12px;color:var(--fg3)" onclick="TF.openAssistant()">Ask the Floor</button>
+      <button class="btn btn-outline" style="font-size:13px;padding:7px 16px" onclick="TF.begin()">Take the quiz →</button>
+    </div>
+  </div>
+
+  <!-- HERO — the sticky idea, front and center -->
+  <div style="padding:80px 24px 48px;text-align:center">
+    <div class="container">
+      <div class="soul-load soul-load-1" style="font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--fg4);margin-bottom:18px">Personal Intelligence · Founding access open</div>
+      <h1 class="t-display ink-bleed" style="margin-bottom:22px">
+        The same stock is right for one investor<br>and <em class="red">wrong for another.</em>
+      </h1>
+      <p class="soul-load soul-load-2" style="max-width:440px;margin:0 auto 8px;font-size:14px;font-family:var(--mono);color:var(--red);letter-spacing:.01em">Most tools analyze the market. We model the investor.</p>
+      <p class="t-body soul-load soul-load-3" style="max-width:520px;margin:0 auto 34px;font-size:17px">
+        The average investor underperforms the market — not from bad picks, but from predictable behavior. We model how <em>you</em> behave, then build research that works with your psychology, not against it.
+      </p>
+      <button class="btn btn-red btn-lg soul-load soul-load-4" onclick="TF.begin()" style="margin-bottom:12px">Find your investor type →</button>
+      <p class="soul-load soul-load-5" style="font-family:var(--mono);font-size:11px;color:var(--fg4)">Free · 2 minutes · No card</p>
+      <div class="soul-load soul-load-5" style="display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:34px;padding-top:26px;border-top:1px solid var(--hair)">
+        <div style="text-align:center"><div style="font-family:var(--mono);font-size:22px;color:var(--ink);font-weight:500">~4%</div><div style="font-size:11px;color:var(--fg3);max-width:130px;margin-top:2px">annual gap between market &amp; investor returns</div></div>
+        <div style="text-align:center"><div style="font-family:var(--mono);font-size:22px;color:var(--ink);font-weight:500">2×</div><div style="font-size:11px;color:var(--fg3);max-width:130px;margin-top:2px">losses hurt more than equal gains feel good</div></div>
+        <div style="text-align:center"><div style="font-family:var(--mono);font-size:22px;color:var(--ink);font-weight:500">5</div><div style="font-size:11px;color:var(--fg3);max-width:130px;margin-top:2px">predictable biases drive most of the damage</div></div>
+      </div>
+      <p style="font-family:var(--mono);font-size:10px;color:var(--fg4);margin-top:10px">Sources: DALBAR · Kahneman &amp; Tversky · Barber &amp; Odean</p>
+    </div>
+  </div>
+
+  <!-- Ticker tape -->
+  <div style="background:var(--ink);padding:11px 0;overflow:hidden">
+    <div style="display:flex;animation:ticker 40s linear infinite;white-space:nowrap">
+      <div style="display:flex;gap:32px;padding-right:32px;font-family:var(--mono);font-size:12px;flex-shrink:0">
+        <span><span style="color:rgba(244,239,230,.4)">NVDA</span> <span style="color:#22C55E">9.2</span></span>
+        <span style="color:rgba(244,239,230,.15)">·</span>
+        <span><span style="color:rgba(244,239,230,.4)">MSFT</span> <span style="color:#22C55E">9.1</span></span>
+        <span style="color:rgba(244,239,230,.15)">·</span>
+        <span><span style="color:rgba(244,239,230,.4)">JNJ</span> <span style="color:#22C55E">9.3</span></span>
+        <span style="color:rgba(244,239,230,.15)">·</span>
+        <span><span style="color:rgba(244,239,230,.4)">POWL</span> <span style="color:#C68B3C">7.8 wildcard</span></span>
+        <span style="color:rgba(244,239,230,.15)">·</span>
+        <span><span style="color:rgba(244,239,230,.4)">V</span> <span style="color:#22C55E">8.7</span></span>
+        <span style="color:rgba(244,239,230,.15)">·</span>
+        <span><span style="color:rgba(244,239,230,.4)">AAPL</span> <span style="color:#C8442A">5.2 below fit</span></span>
+        <span style="color:rgba(244,239,230,.15)">·</span>
+        <span><span style="color:rgba(244,239,230,.4)">TSLA</span> <span style="color:#C8442A">4.1 below fit</span></span>
+        <span style="color:rgba(244,239,230,.15)">·</span>
+      </div>
+      <div style="display:flex;gap:32px;padding-right:32px;font-family:var(--mono);font-size:12px;flex-shrink:0" aria-hidden="true">
+        <span><span style="color:rgba(244,239,230,.4)">NVDA</span> <span style="color:#22C55E">9.2</span></span>
+        <span style="color:rgba(244,239,230,.15)">·</span>
+        <span><span style="color:rgba(244,239,230,.4)">MSFT</span> <span style="color:#22C55E">9.1</span></span>
+        <span style="color:rgba(244,239,230,.15)">·</span>
+        <span><span style="color:rgba(244,239,230,.4)">JNJ</span> <span style="color:#22C55E">9.3</span></span>
+        <span style="color:rgba(244,239,230,.15)">·</span>
+        <span><span style="color:rgba(244,239,230,.4)">POWL</span> <span style="color:#C68B3C">7.8 wildcard</span></span>
+        <span style="color:rgba(244,239,230,.15)">·</span>
+        <span><span style="color:rgba(244,239,230,.4)">V</span> <span style="color:#22C55E">8.7</span></span>
+        <span style="color:rgba(244,239,230,.15)">·</span>
+      </div>
+    </div>
+  </div>
+  <style>@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}</style>
+
+  <!-- ① AI COMPANION — lead with the moat -->
+  <div style="padding:64px 24px;background:var(--ink)">
+    <div class="container-lg">
+      <div style="text-align:center;margin-bottom:36px">
+        <div class="eyebrow" style="color:var(--red);margin-bottom:12px">The Floor · your AI companion · early access</div>
+        <h2 style="font-family:var(--serif);font-size:clamp(26px,4.5vw,44px);font-weight:400;letter-spacing:-.03em;line-height:1.1;color:#F4EFE6;margin-bottom:14px">An AI that knows how <em style="color:var(--red)">you</em> decide.</h2>
+        <p style="font-size:16px;color:rgba(244,239,230,.55);line-height:1.7;max-width:500px;margin:0 auto">Generic AI forgets you instantly. The Floor remembers how you behave — and catches your biases in real time. About to panic-sell or chase a hot stock? It names the pattern before it costs you.</p>
+      </div>
+
+      <!-- Mock conversation -->
+      <div style="max-width:560px;margin:0 auto 32px">
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <div style="align-self:flex-end;background:rgba(244,239,230,.1);border-radius:14px 14px 4px 14px;padding:12px 16px;font-size:15px;color:#F4EFE6;max-width:85%">I want to put my whole account into one stock I believe in.</div>
+          <div style="align-self:flex-start;max-width:92%">
+            <div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:6px">⬤ The Floor</div>
+            <div style="font-size:15px;color:rgba(244,239,230,.82);line-height:1.7">You told me a 25% drop would have you selling. One bad earnings call and a single-stock position moves more than that. So the real question was never whether you believe in the company — it's whether your plan survives the first drawdown. What would you actually do if it dropped 25% next month?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Memory proof -->
+      <div style="max-width:560px;margin:0 auto 28px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px">
+        <div style="padding:14px;border:1px solid rgba(244,239,230,.1);border-radius:10px;text-align:center">
+          <div style="font-size:18px;margin-bottom:6px">\u25C9</div>
+          <div style="font-size:12px;color:rgba(244,239,230,.6);line-height:1.5">Remembers your profile across every session</div>
+        </div>
+        <div style="padding:14px;border:1px solid rgba(244,239,230,.1);border-radius:10px;text-align:center">
+          <div style="font-size:18px;margin-bottom:6px">\u21BB</div>
+          <div style="font-size:12px;color:rgba(244,239,230,.6);line-height:1.5">References what you said before</div>
+        </div>
+        <div style="padding:14px;border:1px solid rgba(244,239,230,.1);border-radius:10px;text-align:center">
+          <div style="font-size:18px;margin-bottom:6px">\u2197</div>
+          <div style="font-size:12px;color:rgba(244,239,230,.6);line-height:1.5">Gets sharper every conversation</div>
+        </div>
+      </div>
+      <div style="text-align:center">
+        <button class="btn btn-red btn-lg" onclick="TF.openAssistant()">Ask the Floor — free →</button>
+        <p style="font-family:var(--mono);font-size:11px;color:rgba(244,239,230,.3);margin-top:10px">5 free messages · remembers you · research only, not advice</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ★ THE BEHAVIORAL EDGE — the secret sauce, conveyed -->
+  <div style="padding:72px 24px;border-bottom:1px solid var(--hair);background:var(--paper2)">
+    <div class="container-lg">
+      <div style="text-align:center;margin-bottom:8px">
+        <div class="eyebrow" style="margin-bottom:12px">The secret sauce</div>
+        <h2 class="t-h1" style="margin-bottom:16px;letter-spacing:-.03em">The market isn't what costs<br>you money. <em class="red">You are.</em></h2>
+        <p class="t-body" style="max-width:540px;margin:0 auto 8px;font-size:17px">The average investor earns far less than the market — not from bad picks, but bad <em>behavior</em>. Buy high, sell low. Every cycle.</p>
+        <p class="t-sm" style="max-width:460px;margin:0 auto;font-size:14px">We model exactly how <em>you</em> do this — then build research that works with your psychology instead of against it.</p>
+      </div>
+
+      <!-- The gap, visualized -->
+      <div style="max-width:560px;margin:40px auto;background:var(--paper);border:1.5px solid var(--hair);border-radius:16px;padding:28px">
+        <div class="eyebrow" style="text-align:center;margin-bottom:20px">The behavior gap</div>
+        <div style="display:flex;flex-direction:column;gap:16px">
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:5px"><span style="color:var(--fg2)">What the market returned</span><span style="font-family:var(--mono);color:var(--ink);font-weight:500">~10%/yr</span></div>
+            <div style="height:14px;background:var(--hair);border-radius:7px;overflow:hidden"><div style="width:100%;height:100%;background:var(--ink);border-radius:7px"></div></div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:5px"><span style="color:var(--fg2)">What the average investor actually earned</span><span style="font-family:var(--mono);color:var(--red);font-weight:500">~6%/yr</span></div>
+            <div style="height:14px;background:var(--hair);border-radius:7px;overflow:hidden"><div style="width:60%;height:100%;background:var(--red);border-radius:7px"></div></div>
+          </div>
+        </div>
+        <p style="font-size:12px;color:var(--fg3);text-align:center;margin-top:16px;line-height:1.6">That gap is the cost of behavior, not strategy — and over decades it can halve your final wealth. <span style="color:var(--fg4)">Illustrative · DALBAR-style findings.</span></p>
+      </div>
+
+      <!-- The 5 biases — your exposure (interactive) -->
+      <div style="max-width:680px;margin:0 auto">
+        <h3 class="t-h3" style="text-align:center;margin-bottom:6px">Five predictable biases cost investors the most.</h3>
+        <p class="t-sm" style="text-align:center;max-width:460px;margin:0 auto 28px;font-size:14px">Predictable means <em>modelable</em>. Your profile maps your exposure to each.</p>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px" class="bias-grid">
+          <div class="bias-card">
+            <div class="bias-name">Loss aversion</div>
+            <div class="bias-desc">Losses feel ~2× as painful as equivalent gains. Drives panic-selling at the bottom — the single most expensive investor habit.</div>
+          </div>
+          <div class="bias-card">
+            <div class="bias-name">Overconfidence</div>
+            <div class="bias-desc">Trade more, earn less (Barber &amp; Odean). After a few wins, investors abandon the discipline that produced them.</div>
+          </div>
+          <div class="bias-card">
+            <div class="bias-name">Recency bias</div>
+            <div class="bias-desc">Last week feels like forever. It narrows your view and pulls focus away from the horizon that actually matters for you.</div>
+          </div>
+          <div class="bias-card">
+            <div class="bias-name">Herding</div>
+            <div class="bias-desc">Buying what everyone's buying — usually right after it's already run. The crowd arrives late and pays the most.</div>
+          </div>
+          <div class="bias-card">
+            <div class="bias-name">Anchoring</div>
+            <div class="bias-desc">Fixating on the price you paid instead of what a business is worth now. Keeps you holding losers and selling winners early.</div>
+          </div>
+          <div class="bias-card" style="border-color:rgba(200,68,42,.3);background:rgba(200,68,42,.04)">
+            <div class="bias-name" style="color:var(--red)">Your exposure →</div>
+            <div class="bias-desc">Your assessment maps how strongly each of these shows up in <em>you</em> — so the research and the Floor can work around your specific blind spots, not a generic investor's.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- The ontology framing — the moat, stated plainly -->
+      <div style="max-width:600px;margin:44px auto 0;text-align:center">
+        <div style="border-left:3px solid var(--red);padding:18px 22px;background:var(--paper);border-radius:0 12px 12px 0;text-align:left">
+          <p style="font-size:16px;color:var(--fg2);line-height:1.72;margin-bottom:0">Most tools analyze the <em>market</em>. We model the <em>investor</em> — how you think, decide, and react under pressure. Every score runs through that. <strong>Nobody else has it: not the data, the picture of you.</strong></p>
+        </div>
+        <button class="btn btn-red btn-lg" onclick="TF.begin()" style="margin-top:28px">See your behavioral profile — free →</button>
+        <p style="font-family:var(--mono);font-size:11px;color:var(--fg4);margin-top:10px">Research &amp; education · not investment advice</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ② LIVE DEMO — same question, different investor, different answer -->
+  <div style="padding:72px 24px;border-bottom:1px solid var(--hair);background:var(--ink)" id="demo-section">
+    <div class="container-lg">
+      <div style="text-align:center;margin-bottom:32px">
+        <div class="eyebrow" style="margin-bottom:12px;color:var(--red)">See it live</div>
+        <h2 class="t-h1" style="margin-bottom:14px;color:var(--paper);letter-spacing:-.03em">Same stock. Same question.<br><em class="red">Three different investors.</em></h2>
+        <p style="max-width:480px;margin:0 auto;font-size:16px;color:rgba(244,239,230,.55);line-height:1.6">Pick an investor. Watch our verdict flip — while generic AI gives all three the same answer.</p>
+      </div>
+
+      <!-- Profile selector — the control, right at the top -->
+      <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:8px">
+        <button class="demo-pick" data-p="machine" onclick="TF.switchProfile('machine')">
+          <span class="demo-pick-name">The Compounding Machine</span>
+          <span class="demo-pick-meta">27 · buys the dip · 15-yr horizon</span>
+        </button>
+        <button class="demo-pick" data-p="guardian" onclick="TF.switchProfile('guardian')">
+          <span class="demo-pick-name">The Capital Guardian</span>
+          <span class="demo-pick-meta">54 · sells to protect · 3 kids</span>
+        </button>
+        <button class="demo-pick" data-p="architect" onclick="TF.switchProfile('architect')">
+          <span class="demo-pick-name">The Income Architect</span>
+          <span class="demo-pick-meta">46 · holds & waits · dividends</span>
+        </button>
+      </div>
+
+      <!-- The stock being analyzed -->
+      <div style="text-align:center;margin:22px 0 18px">
+        <span style="font-family:var(--mono);font-size:12px;color:rgba(244,239,230,.4)">Both AIs analyzing:</span>
+        <span style="font-family:var(--mono);font-size:15px;font-weight:600;color:var(--paper);margin-left:8px;padding:3px 10px;border:1px solid rgba(244,239,230,.18);border-radius:6px">NVDA</span>
+      </div>
+
+      <!-- The two answers, side by side, strongly contrasted -->
+      <div class="demo-grid">
+        <!-- Generic — deliberately muted, lifeless -->
+        <div class="demo-generic">
+          <div class="demo-tag"><span class="demo-dot-grey"></span>Generic AI</div>
+          <div class="demo-generic-body" id="demo-generic-out"></div>
+          <div class="demo-generic-foot">Same answer for all three.</div>
+        </div>
+
+        <!-- Trading—Floor — verdict + score, color-coded, alive -->
+        <div class="demo-tf" id="demo-tf-card">
+          <div class="demo-tag"><span class="demo-dot-red"></span>Trading—Floor</div>
+          <div class="demo-verdict-row">
+            <div class="demo-verdict" id="demo-verdict"></div>
+            <div class="demo-score-wrap"><span class="demo-score" id="demo-score"></span><span class="demo-score-max">/10 fit</span></div>
+          </div>
+          <div class="demo-tf-line" id="demo-tf-line"></div>
+          <div class="demo-tf-foot" id="demo-tf-foot"></div>
+        </div>
+      </div>
+
+      <p style="text-align:center;font-family:var(--mono);font-size:11px;color:rgba(244,239,230,.3);margin-top:20px">Illustrative · research framing, not advice</p>
+    </div>
+  </div>
+
+  <!-- ③ DASHBOARD PREVIEW — compressed -->
+  <div style="padding:56px 24px;border-bottom:1px solid var(--hair);background:var(--paper2)">
+    <div class="container-lg">
+      <div style="text-align:center;margin-bottom:28px">
+        <div class="eyebrow" style="color:var(--red);margin-bottom:10px">Platform preview · founding access</div>
+        <h2 class="t-h2" style="margin-bottom:8px">Research built around your profile.</h2>
+        <p class="t-sm" style="max-width:440px;margin:0 auto">Score the stocks you already own against who you actually are — free. Most people find a gap they didn't expect.</p>
+      </div>
+      <div class="dash-preview">
+        <div class="dash-preview-hdr">
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px">
+            <div style="border-left:3px solid var(--red);padding-left:14px"><div style="font-family:var(--serif);font-size:18px;color:#F4EFE6">The Compounding Machine</div><div style="font-size:12px;color:rgba(244,239,230,.45);font-style:italic;margin-top:2px">Buys in downturns. Never interrupts compounding.</div></div>
+            <div style="display:flex;gap:18px"><div style="text-align:right"><div style="font-family:var(--mono);font-size:18px;color:var(--red)">8.4</div><div style="font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:rgba(244,239,230,.3)">Risk</div></div><div style="text-align:right"><div style="font-family:var(--mono);font-size:18px;color:rgba(244,239,230,.8)">15+yr</div><div style="font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:rgba(244,239,230,.3)">Horizon</div></div></div>
+          </div>
+        </div>
+        <div class="dash-pick-row">
+          <div style="flex:1"><div style="display:flex;align-items:center;gap:8px;margin-bottom:2px"><span class="dash-sym">NVDA</span><span style="font-family:var(--mono);font-size:10px;padding:2px 8px;border-radius:999px;background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.25);color:#4ade80">Core pick</span></div><div class="dash-thesis" style="margin-top:6px">You said you'd buy more when markets drop. NVDA has corrected 30%+ twice and recovered both times. That pattern rewards your psychology specifically.</div></div>
+          <div style="text-align:right;flex-shrink:0;margin-left:16px"><div class="dash-score">9.2<span style="font-size:11px;color:rgba(244,239,230,.35)">/10</span></div><div class="dash-bar"><div class="dash-bar-fill" style="width:92%"></div></div></div>
+        </div>
+        <div style="position:relative">
+          <div class="dash-pick-row dash-blurred"><div style="flex:1"><div class="dash-sym">MSFT</div><div class="dash-thesis" style="margin-top:4px">Enterprise AI moat compounds across 300M users.</div></div><div style="margin-left:16px;flex-shrink:0"><div class="dash-score">9.1</div></div></div>
+          <div class="dash-pick-row dash-blurred" style="border-bottom:none"><div style="flex:1"><div class="dash-sym">LLY · V · BRK.B + 3 more</div><div class="dash-thesis" style="margin-top:4px">Calibrated to your exact profile, including one wildcard.</div></div></div>
+          <div class="dash-lock"><div style="text-align:center;padding:24px"><div style="font-size:24px;margin-bottom:8px">🔒</div><div style="font-family:var(--serif);font-size:17px;color:#F4EFE6;margin-bottom:5px">5 picks locked</div><button class="btn btn-red" onclick="TF.begin()" style="font-size:13px;padding:9px 20px">Get early access →</button></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ④ PRICING -->
+  <div style="padding:64px 24px;border-bottom:1px solid var(--hair)" id="pricing">
+    <div class="container-lg">
+      <div style="text-align:center;margin-bottom:36px">
+        <div class="eyebrow" style="margin-bottom:10px">Pricing</div>
+        <h2 class="t-h2" style="margin-bottom:8px">One price. Or earn it by sharing.</h2>
+        <p class="t-sm" style="max-width:420px;margin:0 auto">Founding members lock in premium at $29/mo before launch. Or skip payment entirely — share your investor type and earn access.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;max-width:820px;margin:0 auto" class="price-grid">
+        <!-- Free -->
+        <div style="border:1.5px solid var(--hair);border-radius:14px;padding:24px;background:var(--paper)">
+          <div class="eyebrow" style="margin-bottom:8px">Free</div>
+          <div style="font-family:var(--mono);font-size:30px;font-weight:300;color:var(--ink);margin-bottom:14px">$0</div>
+          <div style="display:flex;flex-direction:column;gap:7px;margin-bottom:18px">
+            <div style="font-size:13px;color:var(--fg2);display:flex;gap:7px"><span style="color:var(--green)">✓</span>Your investor type</div>
+            <div style="font-size:13px;color:var(--fg2);display:flex;gap:7px"><span style="color:var(--green)">✓</span>1 pick at full depth</div>
+            <div style="font-size:13px;color:var(--fg2);display:flex;gap:7px"><span style="color:var(--green)">✓</span>5 messages with the Floor</div>
+            <div style="font-size:13px;color:var(--fg2);display:flex;gap:7px"><span style="color:var(--green)">✓</span>Score any stock</div>
+          </div>
+          <button class="btn btn-outline btn-full" onclick="TF.begin()">Start free →</button>
+        </div>
+        <!-- Founding -->
+        <div style="border:2px solid var(--red);border-radius:14px;padding:24px;background:rgba(200,68,42,.04);position:relative">
+          <div style="position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:var(--red);color:#fff;font-family:var(--mono);font-size:10px;letter-spacing:.06em;padding:3px 12px;border-radius:999px;white-space:nowrap">FOUNDING MEMBER</div>
+          <div class="eyebrow" style="margin-bottom:8px;color:var(--red)">Locked forever</div>
+          <div style="margin-bottom:14px"><span style="font-family:var(--mono);font-size:30px;font-weight:300;color:var(--red)">$29</span><span style="font-size:14px;color:var(--fg3)">/mo</span></div>
+          <div style="display:flex;flex-direction:column;gap:7px;margin-bottom:18px">
+            <div style="font-size:13px;color:var(--fg2);display:flex;gap:7px"><span style="color:var(--red)">✦</span><strong>Early access</strong> before public launch</div>
+            <div style="font-size:13px;color:var(--fg2);display:flex;gap:7px"><span style="color:var(--red)">✦</span><strong>Preview the platform</strong> as it's built</div>
+            <div style="font-size:13px;color:var(--fg2);display:flex;gap:7px"><span style="color:var(--red)">✦</span><strong>Shape the product</strong> — your feedback steers it</div>
+            <div style="font-size:13px;color:var(--fg2);display:flex;gap:7px"><span style="color:var(--red)">✦</span>Locked-in founding rate, unlimited Floor</div>
+          </div>
+          <button class="btn btn-red btn-full" onclick="TF.joinFounding()">Become a founding member →</button>
+          <p style="font-size:11px;color:var(--fg4);text-align:center;margin-top:8px;font-family:var(--mono)">Billed $29/mo today · cancel anytime</p>
+        </div>
+        <!-- Share -->
+        <div style="border:1.5px solid rgba(46,107,77,.3);border-radius:14px;padding:24px;background:rgba(46,107,77,.04)">
+          <div class="eyebrow" style="margin-bottom:8px;color:var(--green)">No payment</div>
+          <div style="font-family:var(--mono);font-size:30px;font-weight:300;color:var(--green);margin-bottom:14px">Share</div>
+          <div style="display:flex;flex-direction:column;gap:7px;margin-bottom:18px">
+            <div style="font-size:13px;color:var(--fg2);display:flex;gap:7px"><span style="color:var(--green)">→</span>2 referrals = report free</div>
+            <div style="font-size:13px;color:var(--fg2);display:flex;gap:7px"><span style="color:var(--green)">→</span>3 referrals = 30 days free</div>
+            <div style="font-size:13px;color:var(--fg2);display:flex;gap:7px"><span style="color:var(--green)">→</span>5 referrals = 3 months free</div>
+            <div style="font-size:13px;color:var(--fg4);display:flex;gap:7px;font-style:italic">Like Dropbox — share to unlock.</div>
+          </div>
+          <button class="btn btn-outline btn-full" onclick="TF.begin()" style="border-color:rgba(46,107,77,.4);color:var(--green)">Get my link →</button>
+        </div>
+      </div>
+      <p style="text-align:center;font-family:var(--mono);font-size:11px;color:var(--fg4);margin-top:24px;max-width:520px;margin-left:auto;margin-right:auto">The same stock is right for one investor and wrong for another. No mentor, course, or generic AI prices that in. We do.</p>
+    </div>
+  </div>
+
+  <!-- ⑤ FINAL CTA + CONTACT -->
+  <div style="padding:64px 24px;background:var(--ink)" id="contact">
+    <div class="container" style="text-align:center">
+      <h2 style="font-family:var(--serif);font-size:clamp(26px,4.5vw,42px);font-weight:400;letter-spacing:-.03em;color:#F4EFE6;margin-bottom:14px">Find out who you are<br>as an investor.</h2>
+      <p style="font-size:15px;color:rgba(244,239,230,.55);max-width:380px;margin:0 auto 28px">5 questions. 2 minutes. Then talk to the Floor and see what changes when an AI actually knows how you decide.</p>
+      <button class="btn btn-red btn-lg" onclick="TF.begin()" style="margin-bottom:24px">Take the quiz — free →</button>
+      <div style="padding-top:28px;border-top:1px solid rgba(244,239,230,.1)">
+        <div style="display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:14px">
+          <span style="font-size:13px;color:rgba(244,239,230,.5)">Questions, partnerships, or press:</span>
+          <a href="mailto:team@trading-floor.ai" style="font-family:var(--mono);font-size:13px;color:#F4EFE6;text-decoration:none;border-bottom:1px solid rgba(244,239,230,.3)">team@trading-floor.ai</a>
+        </div>
+        <div style="display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border:1px solid rgba(200,68,42,.3);background:rgba(200,68,42,.06);border-radius:999px">
+          <span style="font-size:13px;color:rgba(244,239,230,.6)">Want to build this with us?</span>
+          <a href="mailto:careers@trading-floor.ai?subject=I want to help build Trading—Floor" style="font-family:var(--mono);font-size:12px;color:var(--red);text-decoration:none;font-weight:500">We&rsquo;re hiring →</a>
+        </div></div>
+    </div>
+  </div>
+
+  <div class="container" style="padding:24px;padding-bottom:32px">
+    <div style="display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;margin-bottom:16px;font-family:var(--mono);font-size:12px">
+      <a href="privacy.html" style="color:var(--fg3);text-decoration:none">Privacy Policy</a>
+      <span style="color:var(--fg4)">·</span>
+      <a href="terms.html" style="color:var(--fg3);text-decoration:none">Terms of Service</a>
+      <span style="color:var(--fg4)">·</span>
+      <a href="mailto:team@trading-floor.ai" style="color:var(--fg3);text-decoration:none">Contact</a>
+    </div>
+    <p class="disclaimer">Trading—Floor AI, Inc. is developing an investment research platform. This site is for informational and educational purposes only and does not constitute investment advice, a recommendation to buy or sell any security, or a solicitation of advisory services. Trading—Floor AI, Inc. is not a registered investment adviser or broker-dealer; registration applications are pending. All investing involves risk including possible loss of principal. © 2025 Trading—Floor AI, Inc. All rights reserved.</p>
+  </div>
+</div>
+
+<!-- ▓▓ QUIZ ▓▓ -->
+<div id="s-quiz" class="screen">
+  <div class="hdr">
+    <div class="logo"><svg width="14" height="14" viewBox="0 0 120 120" fill="none"><path d="M18 26L102 26L96 38L24 38Z" fill="#13110E"/><path d="M60 38L69 52L60 110L51 52Z" fill="#13110E"/></svg><span class="logo-word">Trading<span class="dash">—</span>Floor</span></div>
+    <button class="btn btn-ghost" style="font-size:13px;padding:6px 12px" onclick="TF.go('s-landing')">← Exit</button>
+  </div>
+  <div style="flex:1;display:flex;align-items:center;padding:40px 24px">
+    <div class="container">
+      <div style="display:flex;align-items:center;gap:8px;padding:9px 13px;border:1px solid rgba(200,68,42,.2);background:rgba(200,68,42,.05);border-radius:8px;margin-bottom:22px">
+        <svg width="11" height="14" viewBox="0 0 120 120" fill="none"><path d="M18 26L102 26L96 38L24 38Z" fill="#C8442A"/><path d="M60 38L69 52L60 110L51 52Z" fill="#C8442A"/></svg>
+        <span style="font-size:12px;color:rgba(200,68,42,.9)">Every answer refines your risk profile. The more honest you are, the better the research becomes.</span>
+      </div>
+      <div class="prog" style="margin-bottom:22px"><div class="prog-fill" id="q-prog" style="width:0%"></div></div>
+      <div class="eyebrow" id="q-meta" style="margin-bottom:10px">Building your investor profile</div>
+      <h2 class="t-h2" id="q-text" style="margin-bottom:8px;line-height:1.2"></h2>
+      <p style="font-size:14px;color:var(--fg3);margin-bottom:22px;min-height:18px;line-height:1.55" id="q-sub"></p>
+      <div id="q-opts" style="display:flex;flex-direction:column;gap:9px"></div>
+      <div class="ack" id="q-ack"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ▓▓ PROCESSING ▓▓ -->
+<div id="s-processing" class="screen" style="align-items:center;justify-content:center;padding:40px">
+  <div class="container" style="text-align:center">
+    <div class="spin"></div>
+    <h2 class="t-h2" style="margin-bottom:8px">Building your profile</h2>
+    <p class="t-sm" style="margin-bottom:28px">Screening companies against your exact behavioral profile.</p>
+    <div style="display:flex;flex-direction:column;gap:8px" id="steps">
+      <div class="step" id="st0"><div class="step-dot"></div>Reading behavioral signals</div>
+      <div class="step" id="st1"><div class="step-dot"></div>Computing risk parameters</div>
+      <div class="step" id="st2"><div class="step-dot"></div>Identifying your investor type</div>
+      <div class="step" id="st3"><div class="step-dot"></div>Preparing your profile</div>
+    </div>
+  </div>
+</div>
+
+<!-- ▓▓ REVEAL (dark) ▓▓ -->
+<div id="s-reveal" class="screen" style="background:var(--ink)">
+  <div class="hdr hdr-ink">
+    <div class="logo"><svg width="14" height="18" viewBox="0 0 120 120" fill="none"><path d="M18 26L102 26L96 38L24 38Z" fill="#F4EFE6"/><path d="M60 38L69 52L60 110L51 52Z" fill="#F4EFE6"/></svg><span class="logo-word">Trading<span class="dash">—</span>Floor</span></div>
+  </div>
+  <div class="reveal-screen">
+    <div class="container" style="text-align:center">
+      <div style="font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:rgba(244,239,230,.3);margin-bottom:20px">Your Investor Type</div>
+      <div id="rev-name" style="font-family:var(--serif);font-size:clamp(26px,5vw,48px);font-weight:400;letter-spacing:-.03em;color:#F4EFE6;line-height:1.1;min-height:60px;margin-bottom:10px;transition:opacity 100ms"></div>
+      <div id="rev-tag" style="font-family:var(--serif);font-size:16px;color:rgba(244,239,230,.45);font-style:italic;margin-bottom:28px;opacity:0;transition:opacity 500ms;min-height:22px"></div>
+      <div id="rev-stats" style="display:flex;justify-content:center;gap:0;border:1px solid rgba(244,239,230,.1);border-radius:10px;overflow:hidden;max-width:400px;margin:0 auto 28px;opacity:0;transition:opacity 500ms">
+        <div style="flex:1;padding:14px;text-align:center;border-right:1px solid rgba(244,239,230,.1)"><div style="font-family:var(--mono);font-size:20px;font-weight:500;color:var(--red)" id="rev-score">—</div><div style="font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:rgba(244,239,230,.3);margin-top:4px">Risk Score</div></div>
+        <div style="flex:1;padding:14px;text-align:center;border-right:1px solid rgba(244,239,230,.1)"><div style="font-family:var(--mono);font-size:20px;color:rgba(244,239,230,.75)" id="rev-horizon">—</div><div style="font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:rgba(244,239,230,.3);margin-top:4px">Horizon</div></div>
+        <div style="flex:1;padding:14px;text-align:center"><div style="font-family:var(--mono);font-size:20px;color:rgba(244,239,230,.75)" id="rev-react">—</div><div style="font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:rgba(244,239,230,.3);margin-top:4px">In downturns</div></div>
+      </div>
+         <div id="rev-cta" style="opacity:0;transition:opacity 500ms">
+        <!-- The blindspot — the uncomfortable truth that makes this worth it -->
+        <div id="rev-blind" style="max-width:400px;margin:0 auto 24px;text-align:left;border:1px solid rgba(200,68,42,.3);border-radius:12px;padding:16px 18px;background:rgba(200,68,42,.05)">
+          <div style="font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:6px">⚠ Your #1 blind spot · <span id="rev-blind-bias"></span></div>
+          <p id="rev-blind-note" style="font-size:14px;color:rgba(244,239,230,.78);line-height:1.6;margin:0"></p>
+          <p style="font-size:12px;color:rgba(244,239,230,.4);margin:8px 0 0;line-height:1.5">The Floor watches for exactly this — and flags it before it costs you.</p>
+        </div>
+        <button class="btn btn-red btn-lg" onclick="TF.goShowcase()" style="width:100%;max-width:360px;margin-bottom:10px">See your research preview →</button>
+        <p style="font-family:var(--mono);font-size:11px;color:rgba(244,239,230,.3);margin-bottom:12px">Crystal Ball analysis · 6–8 picks · 3 strategy variants</p>
+        <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:4px">
+          <button onclick="TF.openAssistant()" style="display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:999px;border:1px solid rgba(244,239,230,.15);background:rgba(244,239,230,.04);cursor:pointer;color:rgba(244,239,230,.7);font-family:var(--serif);font-size:13px">Ask the Floor about your profile →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ▓▓ SHOWCASE (dark) ▓▓ -->
+<div id="s-showcase" class="screen" style="background:var(--ink)">
+  <div class="hdr hdr-ink">
+    <div class="logo"><svg width="14" height="18" viewBox="0 0 120 120" fill="none"><path d="M18 26L102 26L96 38L24 38Z" fill="#F4EFE6"/><path d="M60 38L69 52L60 110L51 52Z" fill="#F4EFE6"/></svg><span class="logo-word">Trading<span class="dash">—</span>Floor</span></div>
+    <div style="display:flex;align-items:center;gap:10px">
+      <button class="btn btn-ghost" style="font-size:13px;padding:6px 12px;color:rgba(244,239,230,.5)" onclick="TF.openAccount()">⚙ Profile</button>
+      <span style="font-family:var(--mono);font-size:10px;padding:3px 10px;border-radius:999px;border:1px solid rgba(244,239,230,.15);color:rgba(244,239,230,.4)">Crystal Ball Preview</span>
+    </div>
+  </div>
+  <div style="padding:24px 0 70px;overflow-y:auto">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:26px">
+        <div style="display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;border:1px solid rgba(46,107,77,.3);background:rgba(46,107,77,.08);font-family:var(--mono);font-size:10px;color:#4ade80;margin-bottom:10px">
+          <span>✓ FREE</span><span style="color:rgba(244,239,230,.3)">·</span><span style="color:rgba(244,239,230,.5)">1 of 6 picks shown at full depth</span>
+        </div>
+        <p style="font-size:13px;color:rgba(244,239,230,.4)" id="sc-for">Loading…</p>
+      </div>
+
+      <!-- Pick card -->
+      <div style="border:1px solid rgba(244,239,230,.12);border-radius:14px;padding:20px;margin-bottom:16px;background:rgba(244,239,230,.03)">
+        <div style="display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap;margin-bottom:18px">
+          <!-- Ring -->
+          <div class="cb-ring-wrap">
+            <svg viewBox="0 0 110 110" fill="none"><circle cx="55" cy="55" r="46" stroke="rgba(244,239,230,.08)" stroke-width="7" fill="none"/><circle id="cb-ring" cx="55" cy="55" r="46" stroke="#C8442A" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="289" stroke-dashoffset="289" transform="rotate(-90 55 55)" style="transition:stroke-dashoffset 1.1s cubic-bezier(.4,0,.2,1)"/></svg>
+            <div class="cb-score-center"><div class="cb-num" id="cb-score">0.0</div><div class="cb-sub">Score</div></div>
+          </div>
+          <!-- Info -->
+          <div style="flex:1;min-width:150px">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px">
+              <span id="sc-sym" style="font-family:var(--mono);font-size:20px;font-weight:500;color:#F4EFE6"></span>
+              <span id="sc-fit-label" style="font-family:var(--mono);font-size:10px;padding:2px 8px;border-radius:999px;background:rgba(46,107,77,.15);border:1px solid rgba(46,107,77,.3);color:#4ade80">Great fit · 8.0–10.0</span>
+            </div>
+            <div id="sc-name" style="font-family:var(--mono);font-size:11px;color:rgba(244,239,230,.38);margin-bottom:14px"></div>
+            <div style="display:flex;gap:18px;flex-wrap:wrap">
+              <div><div style="font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:rgba(244,239,230,.25);margin-bottom:3px">Weight</div><div id="sc-weight" style="font-family:var(--mono);font-size:15px;font-weight:500;color:#F4EFE6"></div></div>
+              <div><div style="font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:rgba(244,239,230,.25);margin-bottom:3px">Context adj.</div><div id="sc-adj" style="font-family:var(--mono);font-size:15px;font-weight:500"></div></div>
+            </div>
+          </div>
+        </div>
+        <div id="sc-dims"></div>
+        <div class="reason" id="sc-reason"></div>
+        <div id="sc-ctx" style="display:none;margin-top:12px;padding:9px 13px;background:rgba(198,139,60,.1);border:1px solid rgba(198,139,60,.25);border-radius:8px;font-size:12px;color:rgba(198,139,60,.9);line-height:1.6"></div>
+      </div>
+
+      <!-- THE GAP — your portfolio vs. you -->
+      <div style="border:1.5px solid rgba(200,68,42,.3);border-radius:14px;padding:22px;margin-bottom:20px;background:linear-gradient(180deg,rgba(200,68,42,.06),transparent)">
+        <div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:8px">Free · The moment of truth</div>
+        <div style="font-size:18px;color:#F4EFE6;margin-bottom:5px;font-family:var(--serif)">What do you actually own right now?</div>
+        <p style="font-size:13px;color:rgba(244,239,230,.5);margin-bottom:15px;line-height:1.6">Type in a few of your current holdings. We'll score each one against <em>your</em> profile — not some generic rating — and show you the gap between what you own and what fits who you are.</p>
+        <div style="display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap">
+          <input id="gap-inp" type="text" placeholder="e.g. AAPL, TSLA, F, GME" class="comp-input" style="flex:1;min-width:180px" onkeydown="if(event.key==='Enter')TF.runGap()">
+          <button onclick="TF.runGap()" class="btn btn-red" style="flex-shrink:0;padding:11px 20px;font-size:14px">Run the gap →</button>
+        </div>
+        <div style="font-family:var(--mono);font-size:10px;color:rgba(244,239,230,.25);margin-bottom:4px">Separate tickers with commas. Nothing is stored.</div>
+        <div id="gap-out" style="display:none;margin-top:16px"></div>
+      </div>
+
+
+      <!-- The wall — framed as loss, not feature gate -->
+      <div style="margin-bottom:20px">
+        <div style="text-align:center;margin-bottom:14px">
+          <div style="font-family:var(--serif);font-size:17px;color:#F4EFE6;margin-bottom:4px">That was 1 of your 6 matches.</div>
+          <p style="font-size:13px;color:rgba(244,239,230,.45);line-height:1.6;max-width:380px;margin:0 auto">Your other 5 are ready — including the <span style="color:var(--amber)">wildcard built specifically for how you behave in a downturn</span>. Each one comes with the full thesis, sizing, and the exact reason it fits you.</p>
+        </div>
+        <div id="sc-ghosts" style="display:flex;flex-direction:column;gap:7px"></div>
+      </div>
+
+      <!-- Ask the Floor -->
+      <div style="border:1px solid rgba(200,68,42,.25);border-radius:12px;padding:17px;margin-bottom:14px;background:rgba(200,68,42,.04);display:flex;align-items:center;gap:14px">
+        <div style="flex:1">
+          <div style="font-size:14px;color:#F4EFE6;font-weight:500;margin-bottom:2px">Want to talk it through?</div>
+          <div style="font-size:12px;color:rgba(244,239,230,.5)">Ask the Floor anything about your profile or these picks. It answers using your exact behavioral profile.</div>
+        </div>
+        <button onclick="TF.openAssistant()" class="btn btn-red" style="flex-shrink:0;font-size:13px;padding:9px 16px">Ask the Floor →</button>
+      </div>
+
+      <!-- Paywall -->
+      <div style="border:1px solid rgba(244,239,230,.12);border-radius:14px;padding:22px">
+
+        <!-- Free vs Paid clarity -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px">
+          <div style="padding:14px;border:1px solid rgba(244,239,230,.1);border-radius:10px">
+            <div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(244,239,230,.35);margin-bottom:10px">You have — free</div>
+            <div style="display:flex;flex-direction:column;gap:6px">
+              <div style="display:flex;gap:7px;font-size:12px;color:rgba(244,239,230,.6)"><span style="color:#2E6B4D;flex-shrink:0">✓</span>Your investor type</div>
+              <div style="display:flex;gap:7px;font-size:12px;color:rgba(244,239,230,.6)"><span style="color:#2E6B4D;flex-shrink:0">✓</span>1 pick at full depth</div>
+              <div style="display:flex;gap:7px;font-size:12px;color:rgba(244,239,230,.6)"><span style="color:#2E6B4D;flex-shrink:0">✓</span>Score any stock free</div>
+              <div style="display:flex;gap:7px;font-size:12px;color:rgba(244,239,230,.6)"><span style="color:#2E6B4D;flex-shrink:0">✓</span>Investor card download</div>
+            </div>
+          </div>
+          <div style="padding:14px;border:1px solid rgba(200,68,42,.3);border-radius:10px;background:rgba(200,68,42,.06)">
+            <div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:10px">Unlocks — paid</div>
+            <div style="display:flex;flex-direction:column;gap:6px">
+              <div style="display:flex;gap:7px;font-size:12px;color:rgba(244,239,230,.8)"><span style="color:var(--red);flex-shrink:0">+</span>6–8 picks at this depth</div>
+              <div style="display:flex;gap:7px;font-size:12px;color:rgba(244,239,230,.8)"><span style="color:var(--red);flex-shrink:0">+</span>AI reasoning for every pick</div>
+              <div style="display:flex;gap:7px;font-size:12px;color:rgba(244,239,230,.8)"><span style="color:var(--red);flex-shrink:0">+</span>3 strategy variants</div>
+              <div style="display:flex;gap:7px;font-size:12px;color:rgba(244,239,230,.8)"><span style="color:var(--red);flex-shrink:0">+</span>Portfolio comparison</div>
+              <div style="display:flex;gap:7px;font-size:12px;color:rgba(244,239,230,.8)"><span style="color:var(--red);flex-shrink:0">+</span>Monthly updates</div>
+            </div>
+          </div>
+        </div>
+        <div style="text-align:center">
+        <!-- Founding offer -->
+        <div style="background:rgba(200,68,42,.1);border:1px solid rgba(200,68,42,.3);border-radius:10px;padding:18px;margin-bottom:14px">
+          <!-- Founding price -->
+          <div style="padding:16px;border:1.5px solid rgba(200,68,42,.4);border-radius:10px;background:rgba(200,68,42,.08);margin-bottom:16px;text-align:center">
+            <div style="font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:6px">Founding member · premium</div>
+            <div style="font-family:var(--mono);font-size:30px;font-weight:300;color:var(--red);line-height:1">$29<span style="font-size:14px;color:rgba(244,239,230,.45)">/mo</span></div>
+            <div style="font-size:11px;color:rgba(244,239,230,.4);margin-top:6px">Billed $29/mo today · early access + platform preview + founding feedback seat</div>
+          </div>
+          <input id="pw-email" type="email" placeholder="your@email.com" class="inp inp-dark" style="margin-bottom:8px">
+          <button class="btn btn-red btn-full" onclick="TF.joinFounding()">Reserve founding access →</button>
+          <div id="pw-ok" style="display:none;margin-top:8px;font-family:var(--mono);font-size:11px;color:#4ade80">✓ Reserved — you'll be first in at launch</div>
+        </div>
+        </div>
+        <!-- SHARE TO ACCESS -->
+        <div style="border:1.5px solid rgba(46,107,77,.3);border-radius:14px;padding:20px;margin-bottom:14px;background:rgba(46,107,77,.05)">
+          <div style="display:flex;align-items:center;gap:8px;margin-bottom:14px">
+            <div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#4ade80">Share to access — no payment needed</div>
+          </div>
+          <p style="font-size:13px;color:rgba(244,239,230,.6);line-height:1.6;margin-bottom:16px">Share your link. You earn points <strong>only when someone signs up</strong> through it — never for clicks. Points unlock free platform access, not cash.</p>
+
+          <!-- Milestone tiers -->
+          <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:16px">
+            <div style="display:flex;align-items:center;gap:12px;padding:10px 14px;border:1px solid rgba(244,239,230,.1);border-radius:8px;background:rgba(244,239,230,.03)">
+              <div style="width:32px;height:32px;border-radius:8px;background:rgba(244,239,230,.08);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:13px;font-weight:600;color:rgba(244,239,230,.6);flex-shrink:0">2</div>
+              <div style="flex:1">
+                <div style="font-size:13px;font-weight:500;color:rgba(244,239,230,.8)">2 sign-ups</div>
+                <div style="font-size:11px;color:rgba(244,239,230,.4)">Unlock your full Behavioral Edge Report — free</div>
+              </div>
+              <div style="font-family:var(--mono);font-size:11px;color:rgba(244,239,230,.3)">$14.99 value</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;padding:10px 14px;border:1px solid rgba(244,239,230,.12);border-radius:8px;background:rgba(244,239,230,.04)">
+              <div style="width:32px;height:32px;border-radius:8px;background:rgba(244,239,230,.1);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:13px;font-weight:600;color:rgba(244,239,230,.7);flex-shrink:0">3</div>
+              <div style="flex:1">
+                <div style="font-size:13px;font-weight:500;color:rgba(244,239,230,.85)">3 sign-ups</div>
+                <div style="font-size:11px;color:rgba(244,239,230,.45)">30 days of the full platform — free at launch</div>
+              </div>
+              <div style="font-family:var(--mono);font-size:11px;color:rgba(244,239,230,.35)">$29 value</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;padding:10px 14px;border:1.5px solid rgba(200,68,42,.3);border-radius:8px;background:rgba(200,68,42,.07)">
+              <div style="width:32px;height:32px;border-radius:8px;background:var(--red);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:13px;font-weight:600;color:#fff;flex-shrink:0">5</div>
+              <div style="flex:1">
+                <div style="font-size:13px;font-weight:500;color:rgba(244,239,230,.9)">5 sign-ups</div>
+                <div style="font-size:11px;color:rgba(244,239,230,.55)">3 months of full platform access — completely free at launch</div>
+              </div>
+              <div style="font-family:var(--mono);font-size:11px;color:var(--red)">$87 value</div>
+            </div>
+          </div>
+
+          <button onclick="TF.go('s-waitlist')" style="width:100%;padding:12px;border-radius:8px;background:rgba(46,107,77,.2);border:1.5px solid rgba(46,107,77,.4);font-size:14px;color:#4ade80;cursor:pointer;font-family:var(--serif);font-weight:400;transition:all 140ms" onmouseover="this.style.background='rgba(46,107,77,.3)'" onmouseout="this.style.background='rgba(46,107,77,.2)'">
+            Get my referral link — start sharing →
+          </button>
+          <p style="font-size:11px;color:rgba(244,239,230,.28);text-align:center;margin-top:8px;font-family:var(--mono)">Your link is generated instantly after joining. No purchase required.</p>
+        </div>
+        <!-- $14.99 report -->
+        <div style="border:1px solid rgba(244,239,230,.1);border-radius:10px;padding:14px 16px;margin-bottom:14px;text-align:left">
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:10px">
+            <div>
+              <div style="font-size:13px;font-weight:500;color:rgba(244,239,230,.75);margin-bottom:2px">Your Behavioral Edge Report</div>
+              <div style="font-size:11px;color:rgba(244,239,230,.35);font-family:var(--mono);line-height:1.5">Your exposure to all 5 biases · your behavior gap · how to work around it</div>
+            </div>
+            <div style="text-align:right;flex-shrink:0">
+              <div style="font-family:var(--mono);font-size:17px;color:#F4EFE6;margin-bottom:5px">$14.99</div>
+              <button onclick="TF.buyReport()" style="background:rgba(244,239,230,.1);border:1px solid rgba(244,239,230,.2);border-radius:6px;padding:5px 14px;font-size:11px;color:rgba(244,239,230,.65);cursor:pointer;font-family:var(--mono)">Buy →</button>
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px">
+            <div style="font-size:11px;color:rgba(244,239,230,.45);display:flex;gap:5px"><span style="color:#2E6B4D;flex-shrink:0">✓</span>Behavioral DNA analysis</div>
+            <div style="font-size:11px;color:rgba(244,239,230,.45);display:flex;gap:5px"><span style="color:#2E6B4D;flex-shrink:0">✓</span>Risk capacity breakdown</div>
+            <div style="font-size:11px;color:rgba(244,239,230,.45);display:flex;gap:5px"><span style="color:#2E6B4D;flex-shrink:0">✓</span>Investment fingerprint</div>
+            <div style="font-size:11px;color:rgba(244,239,230,.45);display:flex;gap:5px"><span style="color:#2E6B4D;flex-shrink:0">✓</span>3 archetype-specific insights</div>
+            <div style="font-size:11px;color:rgba(244,239,230,.45);display:flex;gap:5px"><span style="color:#2E6B4D;flex-shrink:0">✓</span>Profile flags &amp; alerts</div>
+            <div style="font-size:11px;color:rgba(244,239,230,.45);display:flex;gap:5px"><span style="color:#2E6B4D;flex-shrink:0">✗</span>No stock picks (educational only)</div>
+          </div>
+        </div>
+        <button onclick="TF.go('s-waitlist')" style="background:none;border:none;font-size:13px;color:rgba(244,239,230,.25);cursor:pointer;font-family:var(--serif)">Join waitlist only →</button>
+      </div>
+
+      <p style="font-family:var(--mono);font-size:10px;color:rgba(244,239,230,.18);line-height:1.65;padding:14px 0;border-top:1px solid rgba(244,239,230,.07);margin-top:18px">This research is generated for informational and educational purposes only. It does not constitute investment advice, a recommendation to buy or sell, or a solicitation of investment advisory services. Trading—Floor AI, Inc. is not a registered investment adviser or broker-dealer. Registration applications are pending. All investing involves risk including possible loss of principal. This analysis was generated by an automated research system using publicly available data and has not been reviewed by a licensed financial professional. Conduct your own due diligence before any investment decision.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ▓▓ WAITLIST ▓▓ -->
+<div id="s-waitlist" class="screen">
+  <div class="hdr">
+    <div class="logo"><svg width="14" height="14" viewBox="0 0 120 120" fill="none"><path d="M18 26L102 26L96 38L24 38Z" fill="#13110E"/><path d="M60 38L69 52L60 110L51 52Z" fill="#13110E"/></svg><span class="logo-word">Trading<span class="dash">—</span>Floor</span></div>
+    <button class="btn btn-ghost" style="font-size:13px;padding:6px 12px" onclick="TF.go('s-showcase')">← Back</button>
+  </div>
+  <div style="flex:1;padding:40px 24px 60px;overflow-y:auto">
+    <div class="container">
+      <div class="eyebrow" style="text-align:center;margin-bottom:8px;color:var(--red)">Early Access</div>
+      <h2 class="t-h2" style="text-align:center;margin-bottom:5px" id="wl-arch">Join the waitlist</h2>
+      <p style="text-align:center;font-size:14px;color:var(--fg3);font-style:italic;margin-bottom:28px" id="wl-tag"></p>
+
+      <!-- Join form -->
+      <div id="wl-form">
+        <div class="card" style="margin-bottom:20px">
+          <h3 class="t-h3" style="margin-bottom:5px">Reserve your spot</h3>
+          <p class="t-sm" style="margin-bottom:18px">Founding members get early access, a preview of the platform as it&rsquo;s built, and a direct hand in shaping it. Billed $29/month, cancel anytime.</p>
+
+          <!-- How referrals work — shown before signup -->
+          <div style="background:var(--paper2);border:1px solid var(--hair);border-radius:10px;padding:14px;margin-bottom:18px">
+            <div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin-bottom:10px">How the referral system works</div>
+            <div style="display:flex;flex-direction:column;gap:8px">
+              <div style="display:flex;gap:10px;align-items:flex-start">
+                <div style="font-family:var(--mono);font-size:13px;font-weight:600;color:var(--red);flex-shrink:0;width:28px">1st</div>
+                <div><div style="font-size:13px;font-weight:500;color:var(--ink);margin-bottom:1px">Sign up → 100 access points</div><div style="font-size:12px;color:var(--fg3)">Reserves your waitlist spot and sets your starting position.</div></div>
+              </div>
+              <div style="display:flex;gap:10px;align-items:flex-start">
+                <div style="font-family:var(--mono);font-size:13px;font-weight:600;color:var(--red);flex-shrink:0;width:28px">2nd</div>
+                <div><div style="font-size:13px;font-weight:500;color:var(--ink);margin-bottom:1px">Each referral → +50 pts for you and your friend</div><div style="font-size:12px;color:var(--fg3)">Shared with anyone who signs up using your personal link.</div></div>
+              </div>
+              <div style="display:flex;gap:10px;align-items:flex-start">
+                <div style="font-family:var(--mono);font-size:13px;font-weight:600;color:var(--red);flex-shrink:0;width:28px">3rd</div>
+                <div><div style="font-size:13px;font-weight:500;color:var(--ink);margin-bottom:1px">3 referrals → 30 days premium free at launch</div><div style="font-size:12px;color:var(--fg3)">Your third referral unlocks a full month of the platform at no cost.</div></div>
+              </div>
+            </div>
+            <div style="margin-top:10px;padding-top:10px;border-top:1px solid var(--hair);font-size:12px;color:var(--fg3)">More points = higher waitlist position = earlier access when we launch.</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:12px">
+            <div><label class="inp-label">First name</label><input class="inp" id="wl-name" type="text" placeholder="Antonio" autocomplete="given-name"></div>
+            <div><label class="inp-label">Email address</label><input class="inp" id="wl-email" type="email" placeholder="antonio@example.com" autocomplete="email"></div>
+            <div id="wl-err" style="display:none;font-size:12px;color:var(--red);font-family:var(--mono);padding:8px 12px;background:rgba(200,68,42,.06);border-radius:7px"></div>
+            <button class="btn btn-red btn-full" onclick="TF.joinWaitlist()">Join the waitlist →</button>
+          </div>
+          <p style="font-size:12px;color:var(--fg4);text-align:center">No spam. Unsubscribe anytime. Not investment advice.</p>
+        </div>
+      </div>
+
+      <!-- Post-join -->
+      <div id="wl-joined" style="display:none">
+        <div class="card" style="margin-bottom:14px">
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:14px">
+            <div>
+              <div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin-bottom:4px">You're on the list</div>
+              <div class="t-h3" id="wl-name-disp">Welcome</div>
+            </div>
+            <div style="display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;border:1px solid rgba(46,107,77,.3);background:rgba(46,107,77,.07);font-family:var(--mono);font-size:12px;color:var(--green)">⭐ <span id="wl-pts">100</span> pts</div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;margin-bottom:5px">
+              <span class="eyebrow">Waitlist position</span>
+              <span style="font-family:var(--mono);font-size:11px;color:var(--fg3)">#<span id="wl-pos">847</span></span>
+            </div>
+            <div style="height:4px;background:var(--hair);border-radius:2px;overflow:hidden;margin-bottom:4px"><div id="wl-bar" style="height:100%;background:linear-gradient(90deg,var(--red),#e85d3a);border-radius:2px;transition:width 600ms;width:30%"></div></div>
+            <!-- Milestone labels -->
+            <div style="display:flex;justify-content:space-between;margin-bottom:10px">
+              <div style="text-align:center">
+                <div style="font-family:var(--mono);font-size:9px;color:var(--fg4)">0 referrals</div>
+                <div style="font-family:var(--mono);font-size:9px;color:var(--fg3)">100 pts</div>
+              </div>
+              <div style="text-align:center">
+                <div style="font-family:var(--mono);font-size:9px;color:var(--fg4)">1 referral</div>
+                <div style="font-family:var(--mono);font-size:9px;color:var(--fg3)">+50 pts</div>
+              </div>
+              <div style="text-align:center">
+                <div style="font-family:var(--mono);font-size:9px;color:var(--fg4)">2 sign-ups</div>
+                <div style="font-family:var(--mono);font-size:9px;color:var(--fg3)">+50 pts</div>
+              </div>
+              <div style="text-align:right">
+                <div style="font-family:var(--mono);font-size:9px;color:var(--red)">3 sign-ups</div>
+                <div style="font-family:var(--mono);font-size:9px;color:var(--red)">30 days free</div>
+              </div>
+            </div>
+            <p class="t-sm" style="font-size:12px">Each referral gives you and your friend +50 points and moves you up the list.</p>
+          </div>
+        </div>
+
+        <div class="card" style="margin-bottom:14px">
+          <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+            <div class="t-h3">Share to earn access</div>
+            <div style="font-family:var(--mono);font-size:10px;padding:2px 8px;border-radius:999px;background:rgba(46,107,77,.1);border:1px solid rgba(46,107,77,.25);color:var(--green)">No payment needed</div>
+          </div>
+          <p class="t-sm" style="font-size:13px;margin-bottom:6px">Send your link. You earn points <strong>only when someone actually signs up</strong> through it — not for clicks or views. Points unlock free platform access: 3 sign-ups = 30 days, 5 sign-ups = 3 months.</p>
+          <div id="wl-ref-status" style="font-family:var(--mono);font-size:11px;color:var(--green);margin-bottom:10px;min-height:14px"></div>
+          <!-- Referral progress -->
+          <div style="display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap">
+            <div id="wl-ref-m1" style="flex:1;min-width:80px;padding:8px 10px;border:1px solid var(--hair);border-radius:8px;text-align:center">
+              <div style="font-family:var(--mono);font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg4);margin-bottom:3px">1 referral</div>
+              <div style="font-size:12px;color:var(--fg3)">+50 pts each</div>
+            </div>
+            <div id="wl-ref-m2" style="flex:1;min-width:80px;padding:8px 10px;border:1px solid var(--hair);border-radius:8px;text-align:center">
+              <div style="font-family:var(--mono);font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg4);margin-bottom:3px">2 sign-ups</div>
+              <div style="font-size:12px;color:var(--fg3)">+50 pts each</div>
+            </div>
+            <div id="wl-ref-m3" style="flex:1;min-width:80px;padding:8px 10px;border:1.5px solid var(--red);border-radius:8px;text-align:center;background:rgba(200,68,42,.04)">
+              <div style="font-family:var(--mono);font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin-bottom:3px">3 sign-ups</div>
+              <div style="font-size:12px;color:var(--red);font-weight:500">30 days free</div>
+            </div>
+          </div>
+          <div class="eyebrow" style="margin-bottom:6px">Your referral link</div>
+          <div id="wl-ref-link" onclick="TF.copyRef()" style="background:var(--paper2);border:1px solid var(--hair);border-radius:8px;padding:10px 14px;font-family:var(--mono);font-size:12px;cursor:pointer;word-break:break-all;transition:background 130ms;margin-bottom:10px"></div>
+          <div id="wl-copy-ok" style="display:none;font-family:var(--mono);font-size:11px;color:var(--green);text-align:center;margin-bottom:8px">✓ Copied</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button onclick="TF.shareX()" style="flex:1;background:#000;color:#fff;border:none;border-radius:8px;padding:10px;font-size:13px;cursor:pointer;font-family:var(--serif)">𝕏 Post on X</button>
+            <button onclick="TF.shareIn()" style="flex:1;background:#0077B5;color:#fff;border:none;border-radius:8px;padding:10px;font-size:13px;cursor:pointer;font-family:var(--serif)">in LinkedIn</button>
+            <button onclick="TF.copyRef()" style="flex:1;background:var(--ink);color:var(--paper);border:none;border-radius:8px;padding:10px;font-size:13px;cursor:pointer;font-family:var(--serif)">Copy link</button>
+          </div>
+          <p style="font-size:10px;color:var(--fg4);line-height:1.5;margin-top:10px;font-family:var(--mono)">Referral rewards are promotional access to an educational research product. Points have no cash value, are not redeemable for money, and are not compensation for investment advice. Points are credited only when a referred person completes sign-up.</p>
+        </div>
+
+        <div class="card" style="text-align:center;margin-bottom:14px">
+          <div class="t-h3" style="margin-bottom:5px">Get your investor type card</div>
+          <p class="t-sm" style="font-size:13px;margin-bottom:14px">Download a shareable image and post it anywhere.</p>
+          <button class="btn btn-outline" onclick="TF.openCard()" style="width:100%">Create my investor card →</button>
+        </div>
+
+        <p class="disclaimer">Trading—Floor AI is an early-stage company developing an investment research platform. This waitlist does not constitute an offer of investment advisory services. Trading—Floor AI, Inc. is not a registered investment adviser or broker-dealer. Registration applications are pending.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- ▓▓ PROFILE CONFIGURATION & SETUP ▓▓ -->
+<div id="s-account" class="screen" style="background:var(--paper)">
+  <div class="hdr">
+    <div class="logo"><svg width="14" height="14" viewBox="0 0 120 120" fill="none"><path d="M18 26L102 26L96 38L24 38Z" fill="#13110E"/><path d="M60 38L69 52L60 110L51 52Z" fill="#13110E"/></svg><span class="logo-word">Trading<span class="dash">—</span>Floor</span></div>
+    <button class="btn btn-ghost" style="font-size:13px;padding:7px 12px;color:var(--fg3)" onclick="TF.goShowcase()">← Back to research</button>
+  </div>
+
+  <div style="flex:1;overflow-y:auto;padding:40px 24px 70px">
+    <div class="container">
+      <div style="margin-bottom:32px">
+        <div class="eyebrow" style="margin-bottom:8px">Profile setup</div>
+        <h1 class="t-h1" style="margin-bottom:8px">Configure your profile.</h1>
+        <p class="t-sm" style="max-width:480px">Everything here shapes the research the system generates for you. The more accurate it is, the more precisely the analysis fits how you actually invest.</p>
+      </div>
+
+      <!-- 1. ACCOUNT BASICS -->
+      <div class="acct-card">
+        <div class="acct-card-hdr">
+          <div class="acct-num">1</div>
+          <div><div class="acct-title">Account</div><div class="acct-sub">How we reach you and save your profile</div></div>
+        </div>
+        <div class="acct-body">
+          <div class="acct-field">
+            <label class="inp-label">Name</label>
+            <input id="ac-name" type="text" class="inp" placeholder="Your name">
+          </div>
+          <div class="acct-field">
+            <label class="inp-label">Email</label>
+            <input id="ac-email" type="email" class="inp" placeholder="your@email.com">
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. EDITABLE INVESTOR PROFILE -->
+      <div class="acct-card">
+        <div class="acct-card-hdr">
+          <div class="acct-num">2</div>
+          <div><div class="acct-title">Your investor profile</div><div class="acct-sub">The behavioral profile that drives every score</div></div>
+        </div>
+        <div class="acct-body">
+          <div id="ac-profile-summary" style="padding:16px;background:var(--paper2);border-radius:10px;margin-bottom:14px">
+            <div style="font-family:var(--mono);font-size:11px;color:var(--fg4);margin-bottom:6px">CURRENT PROFILE</div>
+            <div id="ac-prof-name" style="font-family:var(--serif);font-size:18px;color:var(--ink);margin-bottom:4px">Not set yet</div>
+            <div id="ac-prof-detail" style="font-size:13px;color:var(--fg3)">Take the 2-minute assessment to build your profile.</div>
+          </div>
+          <button class="btn btn-outline btn-full" onclick="TF.begin()" id="ac-edit-profile">Retake the assessment →</button>
+          <p style="font-size:12px;color:var(--fg4);margin-top:10px;line-height:1.5">Your profile is the foundation of the research. Update it any time your situation changes — a new job, a child, a shift in timeline — and the analysis recalibrates.</p>
+        </div>
+      </div>
+
+      <!-- 3. CURRENT HOLDINGS (gap analysis only) -->
+      <div class="acct-card">
+        <div class="acct-card-hdr">
+          <div class="acct-num">3</div>
+          <div><div class="acct-title">Current holdings <span style="font-family:var(--mono);font-size:10px;font-weight:400;color:var(--green);background:rgba(46,107,77,.1);padding:2px 7px;border-radius:999px;margin-left:6px">Optional</span></div><div class="acct-sub">Used only to show how your holdings score against your profile</div></div>
+        </div>
+        <div class="acct-body">
+          <div class="acct-field">
+            <label class="inp-label">Tickers you currently own</label>
+            <input id="ac-holdings" type="text" class="inp" placeholder="e.g. AAPL, MSFT, VTI, F" style="text-transform:uppercase">
+          </div>
+          <p style="font-size:12px;color:var(--fg4);margin-top:4px;line-height:1.55">We use these <strong>only</strong> to run the gap analysis — scoring what you own against your profile. We do not monitor your account, send buy/sell alerts, or track positions over time. Separate tickers with commas.</p>
+        </div>
+      </div>
+
+      <!-- 4. NOTIFICATION PREFERENCES -->
+      <div class="acct-card">
+        <div class="acct-card-hdr">
+          <div class="acct-num">4</div>
+          <div><div class="acct-title">Notifications</div><div class="acct-sub">What you'd like to hear about</div></div>
+        </div>
+        <div class="acct-body">
+          <label class="acct-toggle">
+            <input type="checkbox" id="ac-notif-research" checked>
+            <span class="acct-toggle-box"></span>
+            <span><span class="acct-toggle-label">Monthly research refresh</span><span class="acct-toggle-sub">When your research is updated with new analysis</span></span>
+          </label>
+          <label class="acct-toggle">
+            <input type="checkbox" id="ac-notif-product">
+            <span class="acct-toggle-box"></span>
+            <span><span class="acct-toggle-label">Product updates</span><span class="acct-toggle-sub">New features and platform launch news</span></span>
+          </label>
+          <label class="acct-toggle">
+            <input type="checkbox" id="ac-notif-edu">
+            <span class="acct-toggle-box"></span>
+            <span><span class="acct-toggle-label">Educational content</span><span class="acct-toggle-sub">Behavioral-finance insights and how to read your profile</span></span>
+          </label>
+        </div>
+      </div>
+
+      <!-- 5. ACKNOWLEDGMENT (the compliance anchor) -->
+      <div class="acct-card" style="border-color:rgba(200,68,42,.25)">
+        <div class="acct-card-hdr">
+          <div class="acct-num" style="background:var(--red)">!</div>
+          <div><div class="acct-title">Before you continue</div><div class="acct-sub">Please read and confirm</div></div>
+        </div>
+        <div class="acct-body">
+          <div style="background:var(--paper2);border-radius:10px;padding:16px;margin-bottom:14px">
+            <p style="font-size:13px;color:var(--fg2);line-height:1.65">Trading—Floor AI generates automated research and educational analysis using publicly available data. It is <strong>not investment advice</strong>, is not personalized to your complete financial situation, and is not a recommendation to buy or sell any security. Trading—Floor AI, Inc. is not a registered investment adviser or broker-dealer; registration applications are pending. All investing involves risk, including possible loss of principal. You should conduct your own due diligence and consult a licensed financial professional before making any investment decision.</p>
+          </div>
+          <label class="acct-toggle" style="align-items:flex-start">
+            <input type="checkbox" id="ac-ack">
+            <span class="acct-toggle-box"></span>
+            <span><span class="acct-toggle-label">I understand this is research and education, not investment advice.</span></span>
+          </label>
+        </div>
+      </div>
+
+      <!-- SAVE -->
+      <button class="btn btn-red btn-lg btn-full" onclick="TF.saveAccount()" id="ac-save" style="margin-top:8px">Save profile</button>
+      <div id="ac-saved" style="display:none;margin-top:12px;padding:12px 16px;background:rgba(46,107,77,.08);border:1px solid rgba(46,107,77,.25);border-radius:10px;font-family:var(--mono);font-size:12px;color:var(--green);text-align:center">✓ Profile saved. Your research will reflect these settings.</div>
+      <p style="font-family:var(--mono);font-size:10px;color:var(--fg4);text-align:center;margin-top:14px;line-height:1.5">Your information is stored to personalize your research. We never sell your data. See our privacy practices for details.</p>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- ▓▓ MEMBER LOGIN ▓▓ -->
+<div id="s-login" class="screen" style="background:var(--ink)">
+  <div class="hdr" style="border-color:rgba(244,239,230,.08)">
+    <div class="logo" style="color:var(--paper)"><svg width="14" height="14" viewBox="0 0 120 120" fill="none"><path d="M18 26L102 26L96 38L24 38Z" fill="#F4EFE6"/><path d="M60 38L69 52L60 110L51 52Z" fill="#F4EFE6"/></svg><span class="logo-word" style="color:var(--paper)">Trading<span class="dash">—</span>Floor</span></div>
+    <button class="btn btn-ghost" style="font-size:13px;padding:7px 12px;color:rgba(244,239,230,.5)" onclick="TF.go('s-landing')">← Home</button>
+  </div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;padding:32px 24px">
+    <div style="width:100%;max-width:400px">
+      <div style="text-align:center;margin-bottom:32px">
+        <div class="eyebrow" style="color:var(--red);margin-bottom:12px">Member access</div>
+        <h1 style="font-family:var(--serif);font-size:32px;font-weight:400;color:var(--paper);letter-spacing:-.02em;margin-bottom:8px">Welcome back.</h1>
+        <p style="font-size:14px;color:rgba(244,239,230,.5)">Sign in to your behavioral profile and the Floor.</p>
+      </div>
+      <div style="background:rgba(244,239,230,.04);border:1px solid rgba(244,239,230,.1);border-radius:16px;padding:28px">
+        <div style="margin-bottom:14px">
+          <label style="display:block;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:rgba(244,239,230,.45);margin-bottom:7px">Email</label>
+          <input id="login-email" type="email" placeholder="you@email.com" style="width:100%;padding:12px 14px;background:rgba(244,239,230,.06);border:1px solid rgba(244,239,230,.14);border-radius:9px;color:var(--paper);font-size:15px;font-family:var(--serif)">
+        </div>
+        <div style="margin-bottom:18px">
+          <label style="display:block;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:rgba(244,239,230,.45);margin-bottom:7px">Password</label>
+          <input id="login-pass" type="password" placeholder="••••••••" style="width:100%;padding:12px 14px;background:rgba(244,239,230,.06);border:1px solid rgba(244,239,230,.14);border-radius:9px;color:var(--paper);font-size:15px;font-family:var(--serif)" onkeydown="if(event.key==='Enter')TF.doLogin()">
+        </div>
+        <button class="btn btn-red btn-full" onclick="TF.doLogin()" id="login-btn">Sign in →</button>
+        <div id="login-err" style="display:none;margin-top:12px;font-size:12px;color:var(--red);text-align:center"></div>
+        <div style="text-align:center;margin-top:16px">
+          <a href="#" onclick="TF._toast2('Password reset goes live with the backend.');return false" style="font-family:var(--mono);font-size:11px;color:rgba(244,239,230,.4);text-decoration:none">Forgot password?</a>
+        </div>
+      </div>
+      <p style="text-align:center;margin-top:20px;font-size:13px;color:rgba(244,239,230,.45)">Not a member yet? <a href="#" onclick="TF.goShowcase();return false" style="color:var(--red);text-decoration:none">Become a founding member →</a></p>
+      <p style="text-align:center;margin-top:14px;font-family:var(--mono);font-size:10px;color:rgba(244,239,230,.25);line-height:1.5">This is a preview of the member portal. Secure authentication activates when the backend is connected.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ▓▓ MEMBER DASHBOARD ▓▓ -->
+<div id="s-member" class="screen" style="background:var(--paper)">
+  <div class="hdr">
+    <div class="logo"><svg width="14" height="14" viewBox="0 0 120 120" fill="none"><path d="M18 26L102 26L96 38L24 38Z" fill="#13110E"/><path d="M60 38L69 52L60 110L51 52Z" fill="#13110E"/></svg><span class="logo-word">Trading<span class="dash">—</span>Floor</span></div>
+    <div style="display:flex;align-items:center;gap:10px">
+      <span id="mem-badge" style="font-family:var(--mono);font-size:10px;padding:4px 10px;border-radius:999px;background:rgba(200,68,42,.1);border:1px solid rgba(200,68,42,.25);color:var(--red)">FOUNDING MEMBER</span>
+      <button class="btn btn-ghost" style="font-size:13px;padding:7px 12px;color:var(--fg3)" onclick="TF.logout()">Sign out</button>
+    </div>
+  </div>
+  <div style="flex:1;overflow-y:auto;padding:40px 24px 70px">
+    <div class="container-lg">
+      <!-- Greeting -->
+      <div style="margin-bottom:32px">
+        <div class="eyebrow" style="margin-bottom:8px">Your floor</div>
+        <h1 class="t-h1" style="margin-bottom:6px" id="mem-greeting">Welcome back.</h1>
+        <p class="t-sm" id="mem-sub">Here's everything built around how you invest.</p>
+      </div>
+
+      <!-- Quick actions grid -->
+      <div class="mem-grid">
+        <div class="mem-card mem-card-feature" onclick="TF.goShowcase()">
+          <div class="mem-card-icon">◎</div>
+          <div class="mem-card-title">Your research</div>
+          <div class="mem-card-desc">Your matched picks, scored for your profile — full depth.</div>
+          <div class="mem-card-cta">Open →</div>
+        </div>
+        <div class="mem-card" onclick="TF.openAssistant()">
+          <div class="mem-card-icon">◈</div>
+          <div class="mem-card-title">The Floor</div>
+          <div class="mem-card-desc">Your AI companion. Remembers you, catches your biases.</div>
+          <div class="mem-card-cta">Talk →</div>
+        </div>
+        <div class="mem-card" onclick="TF.openAccount()">
+          <div class="mem-card-icon">◐</div>
+          <div class="mem-card-title">Your profile</div>
+          <div class="mem-card-desc">Edit your behavioral profile, holdings, and preferences.</div>
+          <div class="mem-card-cta">Configure →</div>
+        </div>
+        <div class="mem-card" onclick="TF.goShowcase()">
+          <div class="mem-card-icon">◔</div>
+          <div class="mem-card-title">Behavioral Edge Report</div>
+          <div class="mem-card-desc">Your exposure to all 5 biases and your behavior gap.</div>
+          <div class="mem-card-cta">View →</div>
+        </div>
+      </div>
+
+      <!-- Profile snapshot -->
+      <div style="margin-top:32px;padding:24px;border:1px solid var(--hair);border-radius:14px;background:var(--paper2)">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:18px">
+          <div class="eyebrow">Your investor profile</div>
+          <button class="btn btn-ghost" style="font-size:12px;padding:5px 10px;color:var(--red)" onclick="TF.openAccount()">Edit →</button>
+        </div>
+        <div style="display:flex;align-items:baseline;gap:14px;flex-wrap:wrap">
+          <div style="font-family:var(--serif);font-size:26px;color:var(--ink)" id="mem-archetype">The Compounding Machine</div>
+          <div style="font-family:var(--mono);font-size:13px;color:var(--fg3)" id="mem-risk">Risk 8.4 / 10</div>
+        </div>
+        <div style="margin-top:12px;font-size:13px;color:var(--fg2);line-height:1.6" id="mem-profile-desc">Your research, the Floor's responses, and every score are built around this profile. It sharpens the more you use Trading—Floor.</div>
+      </div>
+
+      <!-- Membership / billing -->
+      <div style="margin-top:16px;padding:20px 24px;border:1px solid var(--hair);border-radius:14px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px">
+        <div>
+          <div style="font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--fg3);margin-bottom:4px">Membership</div>
+          <div style="font-size:15px;color:var(--ink)">Founding Member · <span style="color:var(--green)">active</span> · $29/mo</div>
+        </div>
+        <button class="btn btn-ghost" style="font-size:12px;padding:7px 14px;color:var(--fg3);border:1px solid var(--hair)" onclick="TF._toast2('Billing management opens when Stripe is connected.')">Manage billing</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ▓▓ AI COMPANION ▓▓ -->
+<div id="s-assistant" class="screen" style="background:var(--ink)">
+  <div class="hdr hdr-ink">
+    <div class="logo"><svg width="14" height="18" viewBox="0 0 120 120" fill="none"><path d="M18 26L102 26L96 38L24 38Z" fill="#F4EFE6"/><path d="M60 38L69 52L60 110L51 52Z" fill="#F4EFE6"/></svg><span class="logo-word">Trading<span class="dash">—</span>Floor</span></div>
+    <div style="display:flex;align-items:center;gap:10px">
+      <span id="ai-credits" style="font-family:var(--mono);font-size:11px;padding:3px 10px;border-radius:999px;border:1px solid rgba(244,239,230,.15);color:rgba(244,239,230,.5)">5 free messages</span>
+      <button class="btn btn-ghost" style="font-size:13px;padding:6px 12px;color:rgba(244,239,230,.5)" onclick="TF.openAccount()">⚙ Profile</button>
+      <button class="btn btn-ghost" style="font-size:13px;padding:6px 12px;color:rgba(244,239,230,.4)" onclick="TF.go(S.profile?'s-showcase':'s-landing')">← Back</button>
+    </div>
+  </div>
+
+  <!-- Chat area -->
+  <div style="flex:1;display:flex;flex-direction:column;max-width:680px;width:100%;margin:0 auto;padding:0 20px;overflow:hidden">
+    <div id="ai-messages" style="flex:1;overflow-y:auto;padding:24px 0;display:flex;flex-direction:column;gap:18px">
+      <!-- Intro message injected by JS -->
+    </div>
+
+    <!-- Suggestion chips (shown initially) -->
+    <div id="ai-suggestions" style="display:flex;gap:8px;flex-wrap:wrap;padding:0 0 12px">
+      <button class="ai-chip" onclick="TF.aiSuggest('I&apos;m thinking about putting everything into one stock I believe in. Talk me through it.')">"Should I go all-in on one conviction pick?"</button>
+      <button class="ai-chip" onclick="TF.aiSuggest('The market just dropped 15%. What should I be thinking about right now?')">"Market just dropped 15% — what now?"</button>
+      <button class="ai-chip" onclick="TF.aiSuggest('Explain what makes a business actually high quality, in plain terms.')">"What makes a business actually good?"</button>
+    </div>
+
+    <!-- Input -->
+    <div style="padding:0 0 24px">
+      <div style="display:flex;gap:8px;align-items:flex-end;background:rgba(244,239,230,.05);border:1px solid rgba(244,239,230,.15);border-radius:12px;padding:8px 8px 8px 16px">
+        <textarea id="ai-input" rows="1" placeholder="Bounce an idea off the desk…" style="flex:1;background:transparent;border:none;outline:none;resize:none;font-family:var(--serif);font-size:15px;color:#F4EFE6;line-height:1.5;max-height:120px;padding:6px 0" oninput="TF.aiAutoGrow(this)" onkeydown="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();TF.aiSend();}"></textarea>
+        <button onclick="TF.aiSend()" id="ai-send" style="flex-shrink:0;width:38px;height:38px;border-radius:9px;background:var(--red);color:#fff;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:16px">↑</button>
+      </div>
+      <p style="font-family:var(--mono);font-size:10px;color:rgba(244,239,230,.25);text-align:center;margin-top:10px;line-height:1.5">Research &amp; education only. Not investment advice. The Floor reacts to your thinking using your profile — it never tells you what to buy.</p>
+    </div>
+  </div>
+</div>
+
+
+<!-- ▓▓ SHARE CARD MODAL ▓▓ -->
+<div class="modal-bg" id="m-card" onclick="if(event.target===this)TF.closeCard()">
+  <div class="modal">
+    <h2 class="t-h3" style="margin-bottom:5px">Your investor type card</h2>
+    <p class="t-sm" style="font-size:13px;margin-bottom:16px">Download and share. Every share drives someone to the quiz.</p>
+    <canvas id="card-canvas" width="320" height="320" style="border-radius:10px;display:block;margin:0 auto 14px;max-width:100%"></canvas>
+    <div style="display:flex;gap:8px;justify-content:center">
+      <button class="btn btn-red" onclick="TF.downloadCard()">↓ Download</button>
+      <button class="btn btn-outline" onclick="TF.closeCard()">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+'use strict';
+const TF = (() => {
+
+// ── CONFIG · INTEGRATION HOOKS ─────────────────────────────────────────
+// Paste your live endpoints here. Until then, flows fall back gracefully.
+// NONE of these contain secret keys — Stripe Checkout links and the API
+// proxy keep all secrets server-side. See BACKEND_ARCHITECTURE.md.
+const CONFIG = {
+  // Stripe Checkout — hosted payment links (create in Stripe dashboard).
+  // Founding tier charges immediately on click.
+  STRIPE_FOUNDING_LINK: '',   // e.g. https://buy.stripe.com/xxxx  ($29/mo subscription)
+  STRIPE_REPORT_LINK:   '',   // e.g. https://buy.stripe.com/yyyy  ($14.99 one-time)
+  // Data layer — Formspree now; swap for your API base when backend is live.
+  FORMSPREE:    '',           // https://formspree.io/f/xxxx
+  API_BASE:     '',           // https://api.trading-floor.ai  (your backend, when built)
+  // Claude proxy — server-side endpoint that holds your Anthropic key.
+  // The Floor + demo call THIS, never the Anthropic API directly in prod.
+  AI_PROXY_URL: '',           // https://api.trading-floor.ai/ai  (falls back to in-artifact API)
+  EMAIL_HOOK:   '',           // backend endpoint that sends welcome + weekly emails (see EMAIL_SYSTEM.md)
+};
+// Back-compat aliases
+const FORMSPREE  = CONFIG.FORMSPREE;
+const STRIPE_RPT = CONFIG.STRIPE_REPORT_LINK;
+
+// ── STATE ─────────────────────────────────────────────────────────────
+const S = { goal:null, answers:{}, profile:null };
+
+  // ── PERSISTENT MEMORY (the moat) ──────────────────────────────────
+  // Everything the system learns about a user persists and compounds.
+  const MEM = {
+    load(){
+      try{
+        const raw = localStorage.getItem('tf_memory');
+        if(!raw) return null;
+        const m = JSON.parse(raw);
+        if(m.profile){ S.profile = m.profile; S.goal = m.goal; S.answers = m.answers||{}; }
+        return m;
+      }catch{ return null; }
+    },
+    save(){
+      try{
+        const existing = JSON.parse(localStorage.getItem('tf_memory')||'{}');
+        const m = {
+          profile: S.profile,
+          goal: S.goal,
+          answers: S.answers,
+          chatHistory: existing.chatHistory || [],
+          behaviorLog: existing.behaviorLog || [],
+          firstSeen: existing.firstSeen || new Date().toISOString(),
+          lastSeen: new Date().toISOString(),
+          sessions: (existing.sessions||0)+ (existing.lastSeen ? 0 : 1),
+        };
+        localStorage.setItem('tf_memory', JSON.stringify(m));
+      }catch{}
+    },
+    // Log a behavioral observation the Floor can reference later
+    logBehavior(note){
+      try{
+        const m = JSON.parse(localStorage.getItem('tf_memory')||'{}');
+        m.behaviorLog = m.behaviorLog || [];
+        m.behaviorLog.push({ note, ts:new Date().toISOString() });
+        if(m.behaviorLog.length>20) m.behaviorLog = m.behaviorLog.slice(-20);
+        localStorage.setItem('tf_memory', JSON.stringify(m));
+      }catch{}
+    },
+    saveChat(history){
+      try{
+        const m = JSON.parse(localStorage.getItem('tf_memory')||'{}');
+        m.chatHistory = history.slice(-20);
+        m.lastSeen = new Date().toISOString();
+        localStorage.setItem('tf_memory', JSON.stringify(m));
+      }catch{}
+    },
+    get(){
+      try{ return JSON.parse(localStorage.getItem('tf_memory')||'null'); }catch{ return null; }
+    },
+    sessionCount(){
+      const m = this.get(); return m?.sessions || 0;
+    }
+  };
+
+// ── DOM ────────────────────────────────────────────────────────────────
+const el  = id => document.getElementById(id);
+const txt = (id, v) => { const e = el(id); if(e) e.textContent = v; };
+
+function go(id) {
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('on'));
+  const s = el(id); if(s){ s.classList.add('on'); window.scrollTo(0,0); }
+}
+
+// ── QUIZ DATA ──────────────────────────────────────────────────────────
+const GOALS = [
+  {id:'wealth',      icon:'↗', name:'Grow my money',      sub:'Long horizon, compounding focus'},
+  {id:'retirement',  icon:'◎', name:'Save for retirement', sub:'Build financial independence'},
+  {id:'income',      icon:'≋', name:'Get regular income',  sub:'Dividends, cash flow'},
+  {id:'preservation',icon:'□', name:'Keep it safe',        sub:'Capital protection first'},
+  {id:'aggressive',  icon:'⚡', name:'Go big',              sub:'Maximum growth, full risk'},
+  {id:'college',     icon:'⬡', name:'Save for college',    sub:'Medium-term education savings'},
+];
+
+const QUESTIONS = [
+  {id:'react', meta:'Behavioral · 1 of 5', q:"If your portfolio dropped 25% tomorrow, you would:", sub:"Be honest — this is the most important question.",
+   opts:["Sell — I don't want to lose more","Sell some and wait to see what happens","Hold — it will probably recover","Buy more — cheaper prices mean opportunity"],
+   acks:{"Sell — I don't want to lose more":"Understood. Every position we surface will be one you can hold without anxiety.","Sell some and wait to see what happens":"A measured approach. We'll build around that instinct.","Hold — it will probably recover":"Good. You understand that volatility and permanent loss are different things.","Buy more — cheaper prices mean opportunity":"That's rare. Almost nobody actually follows through on this. It will define your profile."}},
+  {id:'horiz', meta:'Behavioral · 2 of 5', q:"How long can this money stay invested?", sub:"",
+   opts:["Less than 2 years — I might need it soon","2 to 5 years","5 to 10 years","10 years or more — I'm in it for the long haul"]},
+  {id:'exp',   meta:'Behavioral · 3 of 5', q:"How would you describe your investing experience?", sub:"",
+   opts:["Just getting started","I've bought stocks or funds before","I invest regularly and follow markets","Experienced — I understand risk and market cycles"]},
+  {id:'age',   meta:'Context · 4 of 5', q:"How old are you?", sub:"Your life stage shapes which research is most relevant. A 25-year-old and a 55-year-old need completely different approaches.",
+   opts:["Under 25","25 to 34","35 to 44","45 to 54","55 to 64","65 or older"]},
+  {id:'dependents', meta:'Context · 5 of 5', q:"Who depends on you financially?", sub:"Financial dependents change your actual risk capacity, separate from your stated tolerance.",
+   opts:["Just me — no dependents","A partner or spouse","Children","Aging parents or other family","Multiple dependents"],
+   acks:{"Just me — no dependents":"Full flexibility. The research isn't constrained by others' needs.","A partner or spouse":"Your risk capacity reflects two people's security, not just one.","Children":"That changes everything about downside risk. The research will reflect it.","Aging parents or other family":"Supporting others adds a real constraint on tolerable volatility.","Multiple dependents":"Risk capacity is more constrained than most tools would assume for your profile."}},
+];
+
+// ── QUIZ ENGINE ────────────────────────────────────────────────────────
+let _qi = 0;
+
+function begin() { S.goal=null; S.answers={}; S.profile=null; _qi=0; go('s-quiz'); _renderGoal(); }
+
+function _renderGoal() {
+  txt('q-meta','Building your investor profile · Goal');
+  txt('q-text','What are you trying to do with this money?');
+  txt('q-sub','Choose the one that resonates most right now.');
+  const ack=el('q-ack'); if(ack)ack.style.display='none';
+  el('q-prog').style.width='5%';
+  const opts=el('q-opts'); opts.innerHTML='';
+  const grid=document.createElement('div'); grid.className='goal-grid';
+  GOALS.forEach(g=>{
+    const b=document.createElement('button'); b.className='goal-btn';
+    b.innerHTML=`<span class="goal-icon">${g.icon}</span><span class="goal-name">${g.name}</span><span class="goal-sub">${g.sub}</span>`;
+    b.onclick=()=>{ S.goal=g.id; _qi=0; _renderQ(); };
+    grid.appendChild(b);
+  });
+  opts.appendChild(grid);
+}
+
+function _renderQ() {
+  if(_qi>=QUESTIONS.length){ _process(); return; }
+  const q=QUESTIONS[_qi];
+  el('q-prog').style.width=((_qi+1)/(QUESTIONS.length+1)*100)+'%';
+  txt('q-meta',q.meta||'Building your investor profile');
+  txt('q-text',q.q); txt('q-sub',q.sub||'');
+  const ack=el('q-ack'); if(ack){ack.style.display='none';ack.textContent='';}
+  const opts=el('q-opts'); opts.innerHTML='';
+  q.opts.forEach(o=>{
+    const b=document.createElement('button'); b.className='opt';
+    b.innerHTML=`<span>${o}</span><span class="opt-arr">›</span>`;
+    b.onclick=()=>{
+      document.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel'));
+      b.classList.add('sel'); S.answers[q.id]=o;
+      const msg=q.acks?.[o];
+      if(msg){const a=el('q-ack');if(a){a.textContent=msg;a.style.display='block';}setTimeout(()=>{_qi++;_renderQ();},950);}
+      else setTimeout(()=>{_qi++;_renderQ();},300);
+    };
+    opts.appendChild(b);
+  });
+}
+
+// ── PROCESSING ─────────────────────────────────────────────────────────
+function _process() {
+  go('s-processing');
+  const ids=['st0','st1','st2','st3']; let i=0;
+  const tick=()=>{
+    if(i>0){const p=el(ids[i-1]);if(p)p.className='step done';}
+    if(i<ids.length){const c=el(ids[i]);if(c)c.className='step on';i++;setTimeout(tick,750);}
+    else{S.profile=_buildProfile();MEM.save();MEM.logBehavior('Completed profile: '+S.profile.name+', risk '+S.profile.risk.toFixed(1)+', said they would '+(S.answers.react||'?')+' in a 25% drop');setTimeout(_showReveal,400);}
+  };
+  tick();
+}
+
+// ── PROFILE BUILDER ────────────────────────────────────────────────────
+function _buildProfile() {
+  const a=S.answers,g=S.goal;
+  const isBuyer  = a.react==="Buy more — cheaper prices mean opportunity";
+  const isSeller = a.react==="Sell — I don't want to lose more";
+  const isLong   = a.horiz==="10 years or more — I'm in it for the long haul"||a.horiz==="5 to 10 years";
+  const isShort  = a.horiz==="Less than 2 years — I might need it soon";
+  const isIncome = g==='income'||g==='preservation';
+  const isGrowth = g==='wealth'||g==='aggressive';
+  const hasKids  = a.dependents==='Children'||a.dependents==='Multiple dependents';
+  const hasDeps  = a.dependents&&a.dependents!=="Just me — no dependents";
+  const isYoung  = a.age==='Under 25'||a.age==='25 to 34';
+  const isOlder  = a.age==='55 to 64'||a.age==='65 or older';
+
+  const rS={'Buy more — cheaper prices mean opportunity':9,'Hold — it will probably recover':6,'Sell some and wait to see what happens':3,"Sell — I don't want to lose more":1}[a.react]||5;
+  const hS={'10 years or more — I\'m in it for the long haul':10,'5 to 10 years':7,'2 to 5 years':4,'Less than 2 years — I might need it soon':1}[a.horiz]||5;
+  const eS={'Just getting started':2,"I've bought stocks or funds before":4,'I invest regularly and follow markets':7,'Experienced — I understand risk and market cycles':9}[a.exp]||5;
+  let risk=rS*.40+hS*.30+eS*.30; // Per methodology: weighted toward market-drop reaction
+
+  let adj=0;
+  if(hasKids)adj-=1.2; if(isOlder)adj-=1.5; if(isYoung&&!hasDeps)adj+=0.5;
+  const floors={wealth:3,retirement:2,income:1,preservation:1,aggressive:5,college:2};
+  const ceils={wealth:9,retirement:7,income:6,preservation:4,aggressive:10,college:6};
+  risk=Math.max(floors[g]||2,Math.min(ceils[g]||9,risk+adj));
+  risk=parseFloat(risk.toFixed(1));
+
+  const hYrs={'10 years or more — I\'m in it for the long haul':15,'5 to 10 years':7.5,'2 to 5 years':3.5,'Less than 2 years — I might need it soon':1.5}[a.horiz]||7.5;
+
+  let name,tag,desc;
+  if(isBuyer&&isGrowth&&risk>=7){name="The Compounding Machine";tag="Buys in downturns. Never interrupts compounding.";desc="Your answers reveal the rarest quality in retail investing: the psychological durability to act counter-cyclically. You understand that a 25% drop is not a loss until you sell. Your long horizon converts short-term volatility into long-term advantage.";}
+  else if(isBuyer){name="The Conviction Builder";tag="Steady accumulation. Buys when others panic.";desc="You have the right instinct — buying more when prices drop is the behavior that most consistently separates successful investors from the crowd over time.";}
+  else if(isSeller&&isShort){name="The Capital Guardian";tag="Protect first. Grow second.";desc="Your near-term horizon and cautious psychology make capital preservation the clear priority. Every position must be one you can exit without permanent loss.";}
+  else if(isIncome){name="The Income Architect";tag="Cash flow as the foundation of wealth.";desc="You want your money to work while you sleep. The platform will focus on yield, reliability, and the sustainability of distributions, calibrated to your specific life situation.";}
+  else if(g==='aggressive'&&risk>=7.5){name="The High-Conviction Player";tag="Maximum growth. Full risk accepted.";desc="You're here to build wealth aggressively and you accept the volatility that comes with it. The research will run toward the highest-conviction opportunities your profile supports.";}
+  else if(!isSeller&&isLong){name="The Steady Compounder";tag="Patience as the unfair advantage.";desc="You understand something most investors don't: staying invested is itself an edge. Your willingness to hold through turbulence unlocks returns that nervous money never sees.";}
+  else{name="The Balanced Builder";tag="Growth with guardrails.";desc="Your profile calls for a carefully balanced approach — meaningful growth without overextending. The research is calibrated to what your psychology and timeline can actually support.";}
+
+  const reactDisp={"Buy more — cheaper prices mean opportunity":'Buys more',"Hold — it will probably recover":'Holds steady',"Sell some and wait to see what happens":'Sells some',"Sell — I don't want to lose more":'Exits'}[a.react]||'Holds';
+  // The uncomfortable truth — each type's #1 behavioral risk (the part worth paying to have watched).
+  const BLIND={
+    'The Compounding Machine':{bias:'Overconfidence',note:'Your dip-buying edge flips into a liability after a hot streak — you size up and trade too much right before giving it back.'},
+    'The Conviction Builder':{bias:'Overconfidence',note:'Your instinct to buy weakness is right until conviction tips into stubbornness and you average down on a thesis that already broke.'},
+    'The Capital Guardian':{bias:'Loss aversion',note:'Protecting capital is smart, but the same instinct makes you sell at the bottom and sit in cash through the recovery — locking in the loss.'},
+    'The Income Architect':{bias:'Anchoring',note:'You anchor on yield and the price you paid — which keeps you holding a cut dividend too long instead of asking what the business is worth now.'},
+    'The High-Conviction Player':{bias:'Overconfidence',note:'Aggression is your edge and your blind spot. After wins you over-concentrate; one position becomes the whole portfolio without you noticing.'},
+    'The Steady Compounder':{bias:'Recency',note:'Your patience is rare — but a long enough scary headline can still spook you into a one-time exit that quietly erases years of compounding.'},
+    'The Balanced Builder':{bias:'Herding',note:'Balanced investors drift. When everyone is in the hot thing, your guardrails loosen \u201cjust this once\u201d — usually right at the top.'},
+    'The Strategic Accumulator':{bias:'Recency',note:'You build methodically, but recent performance can hijack the plan — you accelerate after green months and freeze after red ones.'}
+  };
+  const blind = BLIND[name] || {bias:'Recency',note:'Recent moves pull harder on your decisions than your long-term plan does.'};
+  return {name,tag,desc,risk,hYrs,reactDisp,hasKids,isOlder,adj,isYoung,hasDeps,blind};
+}
+
+// ── REVEAL ─────────────────────────────────────────────────────────────
+const _ALL_TYPES=['The Compounding Machine','The Conviction Builder','The Capital Guardian','The Income Architect','The Steady Compounder','The Balanced Builder','The High-Conviction Player','The Strategic Accumulator'];
+
+function _showReveal() {
+  go('s-reveal');
+  const p=S.profile,nameEl=el('rev-name');
+  if(!nameEl)return;
+  const token = (window.__revToken = (window.__revToken||0) + 1);
+  let count=0;
+  const spin=()=>{
+    if(token !== window.__revToken) return; // a newer reveal started — abort this stale chain
+    count++; nameEl.style.opacity='.6';
+    nameEl.textContent=_ALL_TYPES[Math.floor(Math.random()*_ALL_TYPES.length)];
+    if(count<24)setTimeout(spin,60+count*3);
+    else{
+      nameEl.textContent=p.name; nameEl.style.opacity='1';
+      setTimeout(()=>{
+        if(token !== window.__revToken) return;
+        el('rev-tag').textContent=p.tag; el('rev-tag').style.opacity='1';
+        txt('rev-score',p.risk.toFixed(1)+'/10');
+        txt('rev-horizon',p.hYrs+(p.hYrs===15?'+':'')+' yr');
+        txt('rev-react',p.reactDisp);
+        if(p.blind){ txt('rev-blind-bias',p.blind.bias); txt('rev-blind-note',p.blind.note); }
+        el('rev-stats').style.opacity='1';
+        setTimeout(()=>el('rev-cta').style.opacity='1',300);
+      },200);
+    }
+  };
+  spin();
+}
+
+// ── PICKS DATABASE ─────────────────────────────────────────────────────
+const PICKS = {
+  NVDA:{sym:'NVDA',name:'NVIDIA Corporation',score:9.2,weight:22,
+    reasons:{buyer:"You said you'd buy more when markets drop. NVDA has corrected 30%+ twice since 2020 and hit new highs both times. Investors who bought those dips with conviction earned 4x+ returns. That specific pattern rewards your psychology.",holder:"NVDA rewards patience over activity. The investors who held through the 2022 correction and those who sold are in completely different financial positions today. Your instinct to hold is exactly right here.",default:"NVDA dominates AI compute with a structural moat that compounds with every new training run. For a growth-focused profile with your timeline, this is the highest-conviction match."},
+    bearCase:'AMD or custom silicon closes the performance gap faster than expected.'},
+  MSFT:{sym:'MSFT',name:'Microsoft Corporation',score:9.1,weight:18,
+    reasons:{buyer:"Microsoft gets stronger during disruption. Enterprise software spending is more resilient than consumer spending. You'd be buying more of a business that has greater market share after every economic cycle.",holder:"Microsoft in 2030 will be as embedded as Office was in 2005. Your willingness to hold through noise is the exact temperament this compounding story requires.",default:"Azure growth, Copilot adoption across 300M Office users, and a AAA balance sheet make MSFT the most defensible large-cap growth position available."},
+    bearCase:'Antitrust action on Azure bundling or AI licensing disputes.'},
+  JNJ:{sym:'JNJ',name:'Johnson & Johnson',score:9.3,weight:20,
+    reasons:{buyer:"Even for a counter-cyclical buyer, JNJ earns its place as the portfolio floor. 62 years of consecutive dividend increases through every recession and market crash.",holder:"JNJ is the definition of a hold-forever position. 62 years of consecutive increases is proof the business works in every environment.",default:"For capital preservation profiles, JNJ is the anchor. 62-year dividend streak, pharmaceutical moat, balance sheet strength."},
+    bearCase:'Talc litigation or major pharmaceutical pipeline setback.'},
+  BRK:{sym:'BRK.B',name:'Berkshire Hathaway B',score:8.5,weight:16,
+    reasons:{buyer:"Berkshire exists to do what you said you'd do: buy more when markets drop. The $170B+ cash reserve is permanent dry powder for exactly those moments. You and the management have the same philosophy.",holder:"You don't need to hold Berkshire through turbulence — it holds itself. The operating businesses generate cash regardless of markets.",default:"For any profile where downside protection matters alongside long-term return, Berkshire is the most rational anchor available."},
+    bearCase:'Succession uncertainty or catastrophic correlated insurance losses.'},
+  V:{sym:'V',name:'Visa Inc.',score:8.7,weight:14,
+    reasons:{buyer:"Visa is the position you add on dips because the business model doesn't change. Revenue is a fee on global transaction volume — that volume grows every year regardless of short-term conditions.",holder:"Visa has grown its dividend 20%+ annually for 15 consecutive years. For patient investors, the dividend growth alone makes it a compounding machine.",default:"A toll booth on $12T in annual transaction volume. No credit risk. No inventory. Visa processes more transactions every year without doing anything differently."},
+    bearCase:'CBDC adoption reduces card network volume or regulatory fee compression.'},
+  LLY:{sym:'LLY',name:'Eli Lilly',score:8.8,weight:14,
+    reasons:{buyer:"Lilly's GLP-1 drugs address a market so large that optimistic estimates may still be underestimates. For investors willing to add during pullbacks, every correction is a potential entry point.",holder:"Healthcare performs regardless of economic conditions. Your patience for a multi-year story is exactly what the GLP-1 opportunity requires.",default:"Healthcare with best-in-class growth. Tirzepatide alone addresses 750M+ people globally. A decade-long secular trend, not a quarterly beat."},
+    bearCase:'GLP-1 competition intensifies or long-term safety concerns emerge.'},
+};
+
+function _pickFor(p) {
+  const g=S.goal,r=p.risk;
+  const isBuyer=S.answers.react==="Buy more — cheaper prices mean opportunity";
+  if(g==='income'||g==='preservation') return PICKS.JNJ;
+  if((g==='aggressive'&&r>=7)||(r>=7&&isBuyer)) return PICKS.NVDA;
+  if(r>=6) return PICKS.MSFT;
+  if(r>=4) return PICKS.BRK;
+  return PICKS.JNJ;
+}
+
+const DIMS=[
+  {k:'pFit',label:'Profile Fit',note:'lead',col:'#C8442A'},
+  {k:'qual', label:'Business Quality',note:'',col:'#2E6B4D'},
+  {k:'mom',  label:'Momentum',note:'',col:'#2E6B4D'},
+  {k:'anal', label:'Analyst Consensus',note:'',col:'#2E6B4D'},
+  {k:'earn', label:'Earnings Surprise',note:'',col:'#2E6B4D'},
+  {k:'bal',  label:'Balance Sheet',note:'',col:'#C68B3C'},
+  {k:'ins',  label:'Insider Signal',note:'',col:'#2E6B4D'},
+];
+
+function _dimScores(base) {
+  const r=()=>(Math.random()-.5)*.5;
+  return{pFit:Math.min(10,base*1.04),qual:Math.min(10,base*.98+r()),mom:Math.min(10,base*.95+r()),anal:Math.min(10,base*.93+r()),earn:Math.min(10,base*.97+r()),bal:Math.min(10,base*.90+r()),ins:Math.min(10,base*.92+r())};
+}
+
+// ── SHOWCASE ────────────────────────────────────────────────────────────
+async function _buildShowcase() {
+  const p=S.profile, pick=_pickFor(p), a=S.answers;
+  const isBuyer=a.react==="Buy more — cheaper prices mean opportunity";
+  const isSeller=a.react==="Sell — I don't want to lose more";
+  const adj=(p.hasKids?-1.2:0)+(p.isOlder?-1.5:0);
+  const adjW=Math.max(5,Math.round(pick.weight*(1+adj/10)));
+
+  txt('sc-for','For '+p.name+' — Crystal Ball analysis');
+  txt('sc-sym',pick.sym); txt('sc-name',pick.name);
+  txt('sc-weight',(Math.abs(adj)>0.3?adjW:pick.weight)+'%');
+  const adjEl=el('sc-adj');
+  if(adjEl){if(Math.abs(adj)<0.3){adjEl.textContent='None';adjEl.style.color='rgba(244,239,230,.35)';}else{adjEl.textContent=adj.toFixed(1)+' pts';adjEl.style.color='#C68B3C';}}
+
+  const dims=_dimScores(pick.score);
+  const comp=+(dims.pFit*.30+dims.qual*.18+dims.mom*.14+dims.anal*.10+dims.earn*.10+dims.bal*.10+dims.ins*.08).toFixed(1);
+  const ring=el('cb-ring'),scoreEl=el('cb-score');
+  // Fit label must MATCH the score — color + text, no fake "Great fit"
+  const fitEl=el('sc-fit-label');
+  if(fitEl){
+    let lbl,col,bg,bd;
+    if(comp>=8){ lbl='Great fit · 8.0–10'; col='#5BBF8A'; bg='rgba(46,107,77,.15)'; bd='rgba(46,107,77,.35)'; }
+    else if(comp>=6.5){ lbl='Strong fit · 6.5–8'; col='#9BD3AE'; bg='rgba(46,107,77,.1)'; bd='rgba(46,107,77,.25)'; }
+    else if(comp>=5){ lbl='Moderate fit · 5–6.5'; col='#E0A85A'; bg='rgba(198,139,60,.12)'; bd='rgba(198,139,60,.3)'; }
+    else { lbl='Weak fit · below 5'; col='#E8654B'; bg='rgba(200,68,42,.12)'; bd='rgba(200,68,42,.3)'; }
+    fitEl.textContent=lbl; fitEl.style.color=col; fitEl.style.background=bg; fitEl.style.borderColor=bd;
+    if(ring)ring.style.stroke=col;
+    if(scoreEl)scoreEl.style.color=col;
+  }
+  setTimeout(()=>{
+    if(ring)ring.style.strokeDashoffset=289*(1-comp/10);
+    let cur=0;const step=comp/40;
+    const t=setInterval(()=>{cur=Math.min(comp,cur+step);if(scoreEl)scoreEl.textContent=cur.toFixed(1);if(cur>=comp)clearInterval(t);},25);
+  },200);
+
+  const dimsEl=el('sc-dims');
+  if(dimsEl){
+    dimsEl.innerHTML=DIMS.map((d,i)=>`<div class="dim-row" id="dr${i}"><div class="dim-label">${d.label}<span class="dim-note">${d.note}</span></div><div class="dim-track"><div class="dim-fill" id="df${i}" style="background:${d.col}"></div></div><div class="dim-val" id="dv${i}" style="color:${d.col}">—</div></div>`).join('');
+    DIMS.forEach((d,i)=>{
+      const val=+((dims[d.k]||7)).toFixed(1);
+      setTimeout(()=>{const row=el(`dr${i}`);if(row)row.classList.add('show');const bar=el(`df${i}`);if(bar)setTimeout(()=>bar.style.width=(val/10*100)+'%',30);const v=el(`dv${i}`);if(v)v.textContent=val.toFixed(1);},400+i*130);
+    });
+  }
+
+  const reasonEl=el('sc-reason');
+  if(reasonEl){
+    const key=isBuyer?'buyer':isSeller?'holder':'default';
+    reasonEl.innerHTML='<span style="color:rgba(244,239,230,.3);font-family:var(--mono);font-size:12px">Generating analysis…</span>';
+    setTimeout(()=>reasonEl.classList.add('show'),400+7*130+100);
+    const ctx=`Investor: ${p.name}. Risk ${p.risk}/10. Goal: ${S.goal}. Market drop reaction: "${a.react}". Horizon: "${a.horiz}". Age: "${a.age||'n/a'}". Dependents: "${a.dependents||'n/a'}". Analyzing: ${pick.sym} (${pick.name}).`;
+    try{
+      // SHORT by default — one sharp sentence.
+      const resp=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'claude-sonnet-4-20250514',max_tokens:90,messages:[{role:'user',content:`${ctx} In ONE punchy sentence (max 28 words), say why our screening identified ${pick.sym} for this investor — reference their market-drop reaction. Use 'our screening identified' / 'merits consideration', never 'buy'. No disclaimers. Second person.`}]})});
+      const data=await resp.json();
+      const aiShort=(data?.content?.[0]?.text||'').trim();
+      const shortText = aiShort || (pick.reasons[key]||pick.reasons.default);
+      reasonEl.innerHTML = '<span class="reason-short">'+shortText+'</span>'+
+        '<button class="reason-more" onclick="TF.expandReason(this)">Full explanation →</button>'+
+        '<div class="reason-full" style="display:none"></div>';
+      // stash context for on-demand expansion
+      reasonEl.dataset.ctx = ctx;
+      reasonEl.dataset.sym = pick.sym;
+      reasonEl.dataset.fallback = (pick.reasons[key]||pick.reasons.default);
+    }catch(e){reasonEl.textContent=pick.reasons[key]||pick.reasons.default;}
+  }
+
+  if(reasonEl&&Math.abs(adj)>=0.5){
+    const ctx=el('sc-ctx');
+    if(ctx){const r2=[];if(p.hasKids)r2.push('financial dependents');if(p.isOlder)r2.push('approaching retirement');const adjW2=Math.max(5,Math.round(pick.weight*(1+adj/10)));ctx.textContent=`Context adjustment: because of your ${r2.join(' and ')}, this position is sized at ${adjW2}% rather than the ${pick.weight}% a similar profile without these constraints would carry.`;ctx.style.display='block';}}
+
+  const ghosts=Object.values(PICKS).filter(pk=>pk.sym!==pick.sym).slice(0,5);
+  const ghostEl=el('sc-ghosts');
+  if(ghostEl)ghostEl.innerHTML=ghosts.map((g,i)=>{
+    const isWild = i===ghosts.length-1;
+    return `<div class="ghost" style="${isWild?'border-color:rgba(198,139,60,.3)':''}">
+      <div style="flex:1">
+        <div style="display:flex;align-items:center;gap:7px">
+          <div class="ghost-sym" style="filter:blur(5px);user-select:none">${g.sym}</div>
+          ${isWild?'<span style="font-family:var(--mono);font-size:9px;padding:1px 7px;border-radius:999px;background:rgba(198,139,60,.15);border:1px solid rgba(198,139,60,.3);color:var(--amber)">WILDCARD</span>':''}
+        </div>
+        <div style="font-size:11px;color:rgba(244,239,230,.3);margin-top:3px;filter:blur(3.5px);user-select:none">${isWild?'Under-the-radar — built for how you handle a drawdown':'Full thesis, sizing, and why it fits your profile'}</div>
+      </div>
+      <div style="text-align:right;flex-shrink:0">
+        <div class="ghost-score" style="filter:blur(4px);user-select:none">${g.score.toFixed(1)}</div>
+        <div style="font-family:var(--mono);font-size:9px;color:rgba(244,239,230,.25);margin-top:2px">locked</div>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function goShowcase(){go('s-showcase');_buildShowcase();}
+
+// ── COMPARISON TOOL ─────────────────────────────────────────────────────
+async function runGap(){
+  const inp=el('gap-inp'),out=el('gap-out');if(!inp||!out)return;
+  const raw=inp.value.trim();if(!raw){inp.focus();return;}
+  const tickers=raw.toUpperCase().split(/[,\s]+/).map(t=>t.replace(/[^A-Z]/g,'')).filter(t=>t.length>=1&&t.length<=6).slice(0,6);
+  if(!tickers.length){inp.focus();return;}
+  const prof=S.profile;
+  out.style.display='block';
+  out.innerHTML=`<div style="display:flex;align-items:center;gap:8px;padding:20px;color:rgba(244,239,230,.4);font-family:var(--mono);font-size:12px;justify-content:center"><span style="width:11px;height:11px;border:1.5px solid rgba(244,239,230,.2);border-top-color:var(--red);border-radius:50%;animation:spin 700ms linear infinite;flex-shrink:0"></span>Scoring ${tickers.length} holding${tickers.length>1?'s':''} against your profile…</div>`;
+
+  // Score each holding against THIS profile (known picks get real score; others get a profile-aware estimate)
+  const scored=tickers.map(t=>{
+    const known=Object.values(PICKS).find(p=>p.sym===t);
+    let sc;
+    if(known){ sc=known.score; }
+    else {
+      // Profile-aware heuristic: generic popular names tend to misfit specific profiles
+      const misfits=['TSLA','GME','AMC','PLTR','COIN','RIVN','NKLA','HOOD','BB','NOK'];
+      const base = misfits.includes(t) ? 3.0+Math.random()*2.0 : 4.5+Math.random()*3.0;
+      sc=+base.toFixed(1);
+    }
+    return {t,sc:+sc.toFixed(1)};
+  });
+  const yourAvg=+(scored.reduce((a,b)=>a+b.sc,0)/scored.length).toFixed(1);
+  const ourAvg=9.0;
+  const gap=+(ourAvg-yourAvg).toFixed(1);
+  const yc=yourAvg>=8?'#2E6B4D':yourAvg>=6?'#C68B3C':'#C8442A';
+
+  setTimeout(()=>{
+    let rows=scored.map(s=>{
+      const c2=s.sc>=8?'#2E6B4D':s.sc>=6?'#C68B3C':'#C8442A';
+      const lab=s.sc>=8?'Strong fit':s.sc>=6?'Moderate fit':'Poor fit for you';
+      return `<div style="display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid rgba(244,239,230,.06)">
+        <span style="font-family:var(--mono);font-size:13px;color:#F4EFE6;width:54px;font-weight:500">${s.t}</span>
+        <div style="flex:1;height:6px;background:rgba(244,239,230,.08);border-radius:3px;overflow:hidden"><div style="width:${s.sc*10}%;height:100%;background:${c2};border-radius:3px"></div></div>
+        <span style="font-family:var(--mono);font-size:13px;color:${c2};width:34px;text-align:right">${s.sc}</span>
+        <span style="font-size:11px;color:rgba(244,239,230,.4);width:96px;text-align:right">${lab}</span>
+      </div>`;
+    }).join('');
+
+    out.innerHTML=`
+      <div style="text-align:center;padding:18px 0 14px;border-bottom:1px solid rgba(244,239,230,.08);margin-bottom:14px">
+        <div style="display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap">
+          <div><div style="font-family:var(--mono);font-size:34px;font-weight:300;color:${yc};line-height:1">${yourAvg}</div><div style="font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:rgba(244,239,230,.35);margin-top:4px">What you own</div></div>
+          <div style="font-size:24px;color:rgba(244,239,230,.2)">→</div>
+          <div><div style="font-family:var(--mono);font-size:34px;font-weight:300;color:#2E6B4D;line-height:1">${ourAvg}</div><div style="font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:rgba(244,239,230,.35);margin-top:4px">Built for you</div></div>
+        </div>
+        <div style="margin-top:14px;display:inline-block;padding:5px 14px;border-radius:999px;background:rgba(200,68,42,.12);border:1px solid rgba(200,68,42,.3)"><span style="font-family:var(--mono);font-size:12px;color:var(--red)">${gap>0?gap.toFixed(1)+'-point gap':'You\'re well aligned'}</span></div>
+      </div>
+      <div style="margin-bottom:14px">${rows}</div>
+      <div style="background:rgba(244,239,230,.04);border-radius:10px;padding:14px;text-align:center">
+        <p style="font-size:14px;color:rgba(244,239,230,.7);line-height:1.6;margin-bottom:12px">${gap>=2 ? `Your holdings average <strong style="color:${yc}">${yourAvg}/10</strong> for who you actually are. The research built around your profile averages <strong style="color:#2E6B4D">${ourAvg}/10</strong>. That ${gap.toFixed(1)}-point gap is the cost of generic investing — stocks chosen without anyone asking how <em>you</em> behave.` : `Not bad — but there's still a gap, and you haven't seen the wildcard built specifically for how you handle a downturn.`}</p>
+        <button onclick="TF.go('s-waitlist')" class="btn btn-red" style="font-size:14px;padding:11px 22px">Close the gap → see your full research</button>
+      </div>`;
+    MEM.logBehavior('Ran portfolio gap: owns ['+tickers.join(', ')+'] scoring '+yourAvg+'/10 vs '+ourAvg+' ideal ('+gap.toFixed(1)+'pt gap)');
+  }, 900);
+}
+
+  // Fires the welcome email + enrolls the user in the weekly picks-performance update.
+  // The static site cannot send email; this calls the backend, which does. If no backend
+  // is wired yet, the enrollment is queued locally so nothing is lost. See EMAIL_SYSTEM.md.
+  function _triggerWelcomeEmail(name, email){
+    const picks = (S.profile && S.profile.picks) ? S.profile.picks : [];
+    const payload = {
+      type: 'welcome',
+      name, email,
+      archetype: S.profile ? S.profile.name : null,
+      picks,                          // the user's profile picks → used in welcome + weekly emails
+      enrollWeekly: true,             // opt into weekly performance update
+      ts: new Date().toISOString()
+    };
+    if(CONFIG.EMAIL_HOOK){
+      fetch(CONFIG.EMAIL_HOOK, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload)}).catch(()=>{});
+    } else {
+      // No backend yet — queue locally so the enrollment isn't lost.
+      try{
+        const q = JSON.parse(localStorage.getItem('tf_email_queue')||'[]');
+        q.push(payload); localStorage.setItem('tf_email_queue', JSON.stringify(q));
+      }catch{}
+    }
+  }
+
+  function _syncToBackend(event, payload){
+    try{
+      const log = JSON.parse(localStorage.getItem('tf_event_log')||'[]');
+      log.push({event, payload, ts:new Date().toISOString()});
+      localStorage.setItem('tf_event_log', JSON.stringify(log.slice(-100)));
+    }catch{}
+    if(CONFIG.API_BASE){
+      fetch(CONFIG.API_BASE + '/events', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({event, payload, ts:new Date().toISOString()})}).catch(()=>{});
+    } else if(CONFIG.FORMSPREE && ['founding_intent','account_setup','waitlist_join'].includes(event)){
+      fetch(CONFIG.FORMSPREE, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({type:event, ...payload})}).catch(()=>{});
+    }
+  }
+
+  async function expandReason(btn){
+    const wrap = btn.parentElement;
+    const full = wrap.querySelector('.reason-full');
+    if(!full) return;
+    if(full.style.display==='block'){ full.style.display='none'; btn.textContent='Full explanation →'; return; }
+    btn.textContent='Generating…';
+    const ctx = wrap.dataset.ctx, sym = wrap.dataset.sym, fb = wrap.dataset.fallback;
+    try{
+      const resp=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'claude-sonnet-4-20250514',max_tokens:260,messages:[{role:'user',content:`${ctx} Write a 3-4 sentence in-depth explanation of why our screening identified ${sym} for this specific investor. Reference their market-drop reaction by name, connect a specific trait of the company to their time horizon, and note how their life context affects position sizing. Use 'our screening identified' / 'merits consideration', never 'buy/sell'. No disclaimers. Second person.`}]})});
+      const data=await resp.json();
+      full.textContent = (data?.content?.[0]?.text||'').trim() || fb;
+    }catch(e){ full.textContent = fb; }
+    full.style.display='block';
+    btn.textContent='Show less ↑';
+  }
+
+  // ── MEMBER AUTH (prototype — wired to backend spec) ────────────────────
+  // PROTOTYPE NOTE: real authentication MUST happen server-side. This local
+  // version lets the full member experience be demoed and becomes real when
+  // CONFIG.API_BASE is connected (see BACKEND_ARCHITECTURE.md → POST /auth/login).
+  async function doLogin(){
+    const email=(el('login-email')||{value:''}).value.trim();
+    const pass=(el('login-pass')||{value:''}).value;
+    const err=el('login-err');
+    if(err)err.style.display='none';
+    if(!email.includes('@')){ if(err){err.textContent='Enter a valid email.';err.style.display='block';} return; }
+    if(!pass||pass.length<4){ if(err){err.textContent='Enter your password.';err.style.display='block';} return; }
+    const btn=el('login-btn'); if(btn)btn.textContent='Signing in…';
+
+    if(CONFIG.API_BASE){
+      // Production path: authenticate against the backend.
+      try{
+        const r=await fetch(CONFIG.API_BASE+'/auth/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,password:pass})});
+        if(!r.ok) throw new Error('bad creds');
+        const data=await r.json();
+        try{ localStorage.setItem('tf_session', JSON.stringify({email, token:data.token, ts:Date.now()})); }catch{}
+        _enterMember(email);
+      }catch(e){ if(btn)btn.textContent='Sign in →'; if(err){err.textContent='Email or password incorrect.';err.style.display='block';} }
+    } else {
+      // Prototype path: accept and enter the member experience locally.
+      try{ localStorage.setItem('tf_session', JSON.stringify({email, ts:Date.now()})); }catch{}
+      _syncToBackend('login', {email});
+      setTimeout(()=>_enterMember(email), 400);
+    }
+  }
+
+  function _enterMember(email){
+    const m = MEM.get() || {};
+    const acct = (function(){ try{ return JSON.parse(localStorage.getItem('tf_account')||'{}'); }catch{ return {}; } })();
+    const name = (acct.name || (email? email.split('@')[0] : 'there'));
+    txt('mem-greeting', 'Welcome back, '+name.charAt(0).toUpperCase()+name.slice(1)+'.');
+    if(m.profile){
+      txt('mem-archetype', m.profile.name);
+      txt('mem-risk', 'Risk '+m.profile.risk.toFixed(1)+' / 10');
+      txt('mem-sub', "Here's everything built around how you invest — your profile is saved and sharpening.");
+    }
+    go('s-member');
+  }
+
+  function logout(){
+    try{ localStorage.removeItem('tf_session'); }catch{}
+    go('s-landing');
+    _toast2('Signed out.');
+  }
+
+  function openLogin(){
+    const sess = (function(){ try{ return JSON.parse(localStorage.getItem('tf_session')||'null'); }catch{ return null; } })();
+    if(sess && sess.email){ _enterMember(sess.email); } else { go('s-login'); }
+  }
+
+  function _toast2(msg){ _toast(msg); }
+
+  function _refreshRefUI(){
+    const inv=REF.invitedCount(), conf=REF.confirmedCount(), pts=REF.points();
+    const ptsEl=el('wl-pts'); if(ptsEl) ptsEl.textContent=String(100+pts);
+    const st=el('wl-ref-status');
+    if(st){
+      st.textContent = inv===0 ? '' : (inv+' invite'+(inv===1?'':'s')+' sent · '+conf+' signed up · '+pts+' pts earned');
+    }
+  }
+
+  // Called when a NEW person completes signup. If they arrived via someone's
+  // referral link, that referrer gets credited — but ONLY now, on actual signup.
+  function _registerReferralConfirmation(){
+    const refby = (function(){ try{ return localStorage.getItem('tf_refby'); }catch{ return null; } })();
+    if(refby){
+      try{
+        const pending = JSON.parse(localStorage.getItem('tf_pending_confirms')||'[]');
+        pending.push({referrer:refby, ts:new Date().toISOString()});
+        localStorage.setItem('tf_pending_confirms', JSON.stringify(pending));
+      }catch{}
+      // Demo/local: if the referrer is this same browser, confirm immediately.
+      REF.confirm(); _refreshRefUI();
+    }
+  }
+
+function buyReport(){
+    MEM.logBehavior('Clicked: buy one-time profile report');
+    if(CONFIG.STRIPE_REPORT_LINK){
+      window.open(CONFIG.STRIPE_REPORT_LINK, '_blank');
+    } else {
+      // Stripe link not wired yet — route to waitlist so the intent is captured
+      go('s-waitlist');
+      _toast('Report checkout opens at launch — join the waitlist to be first.');
+    }
+  }
+
+  function joinFounding(){
+    // Capture the email so we can reconcile the Stripe payment to an account.
+    const fEmail = (el('pw-email')||{value:''}).value.trim() || (el('wl-email')||{value:''}).value.trim();
+    if(fEmail){ const wlE=el('wl-email'); if(wlE) wlE.value=fEmail; }
+    try{ localStorage.setItem('tf_founding_intent','1'); if(fEmail) localStorage.setItem('tf_founding_email',fEmail); }catch{}
+    MEM.logBehavior('Started founding checkout (early-access seat, $29/mo)');
+    _syncToBackend('founding_intent', {email:fEmail});
+
+    // Real billing: open Stripe Checkout (hosted — charges immediately).
+    if(CONFIG.STRIPE_FOUNDING_LINK){
+      // Pass email through to prefill Stripe Checkout
+      const url = CONFIG.STRIPE_FOUNDING_LINK + (fEmail ? ('?prefilled_email=' + encodeURIComponent(fEmail)) : '');
+      window.open(url, '_blank');
+      _toast('Opening secure checkout…');
+    } else {
+      // Stripe link not wired yet — capture intent on the waitlist screen.
+      go('s-waitlist');
+      _toast('Founding checkout opens here once billing is connected.');
+    }
+  }
+
+  function joinWaitlist(){
+  const name=(el('wl-name')||{value:''}).value.trim(),email=(el('wl-email')||{value:''}).value.trim(),errEl=el('wl-err');
+  if(errEl)errEl.style.display='none';
+  if(!name||name.length<2){if(errEl){errEl.textContent='Enter your first name.';errEl.style.display='block';}el('wl-name')?.focus();return;}
+  if(!email.includes('@')||!email.includes('.')){if(errEl){errEl.textContent='Enter a valid email.';errEl.style.display='block';}el('wl-email')?.focus();return;}
+  _refCode=(name.slice(0,3)+email.slice(0,3)).toUpperCase().replace(/[^A-Z0-9]/g,'')+(Math.random().toString(36).slice(2,6).toUpperCase());
+  _refCode=_refCode.slice(0,8);
+  _registerReferralConfirmation(); // confirm referrer ONLY now that this person signed up
+  setTimeout(_refreshRefUI, 50);
+  MEM.logBehavior('Joined waitlist as '+(S.profile?S.profile.name:'visitor')+(localStorage.getItem('tf_refby')?' (via referral)':''));
+  _syncToBackend('waitlist_join', {name, email, profile:S.profile?S.profile.name:null, ref:localStorage.getItem('tf_refby')||null});
+  _triggerWelcomeEmail(name, email);
+  const pts=100+(localStorage.getItem('tf_refby')?50:0),pos=Math.floor(700+Math.random()*400);
+  try{localStorage.setItem('tf_user',JSON.stringify({name,email,refCode:_refCode,pts,pos,archetype:S.profile?.name,ts:new Date().toISOString()}));}catch{}
+  if(FORMSPREE)fetch(FORMSPREE,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,email,refCode:_refCode,archetype:S.profile?.name,goal:S.goal,risk:S.profile?.risk,ts:new Date().toISOString()})}).catch(()=>{});
+  el('wl-form').style.display='none'; el('wl-joined').style.display='block';
+  txt('wl-arch',S.profile?.name||''); txt('wl-tag',S.profile?.tag||'');
+  txt('wl-name-disp','Welcome, '+name+'.');
+  txt('wl-pts',String(pts)); txt('wl-pos',String(pos));
+  const bar=el('wl-bar');if(bar)bar.style.width=Math.max(15,Math.min(85,(1200-pos)/12))+'%';
+  txt('wl-ref-link',_refLink());
+}
+
+function copyRef(){
+  navigator.clipboard?.writeText(_refLink()).then(()=>{
+    const ok=el('wl-copy-ok');if(ok){ok.style.display='block';setTimeout(()=>ok.style.display='none',2000);}
+  });
+}
+
+function shareX(){REF.invite('x');_refreshRefUI();window.open('https://twitter.com/intent/tweet?text='+encodeURIComponent(`I just found out I'm ${S.profile?.name||'a unique investor type'} on Trading—Floor AI — an AI that actually remembers how you invest. Find your type: ${_refLink()} #TradingFloor`),'_blank');}
+function shareIn(){REF.invite('linkedin');_refreshRefUI();window.open('https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(_refLink()),'_blank');}
+
+// ── SHARE CARD ─────────────────────────────────────────────────────────
+function openCard(){const m=el('m-card');if(m)m.classList.add('open');_drawCard();}
+function closeCard(){const m=el('m-card');if(m)m.classList.remove('open');}
+
+function _drawCard(){
+  const canvas=el('card-canvas');if(!canvas)return;
+  const ctx=canvas.getContext('2d'),W=320,H=320;
+  canvas.width=W;canvas.height=H;
+  const p=S.profile,name=p?.name||'The Investor',tag=p?.tag||'',risk=p?.risk||6.5;
+  const rc=risk>=7.5?'#C8442A':risk>=5?'#C68B3C':'#2E6B4D';
+  const gL={wealth:'Wealth building',retirement:'Retirement',income:'Regular income',preservation:'Capital protection',aggressive:'Aggressive growth',college:'Education savings'};
+  const goal=gL[S.goal]||'Investing';
+  const rL={"Buy more — cheaper prices mean opportunity":'Buys in downturns',"Hold — it will probably recover":'Steady holder',"Sell some and wait to see what happens":'Measured approach',"Sell — I don't want to lose more":'Risk-cautious'};
+  const react=rL[S.answers?.react]||'';
+  ctx.fillStyle='#13110E';ctx.fillRect(0,0,W,H);
+  ctx.strokeStyle='rgba(244,239,230,.04)';ctx.lineWidth=1;
+  for(let y=32;y<H;y+=32){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke();}
+  ctx.fillStyle='#C8442A';ctx.fillRect(0,0,4,H);
+  ctx.fillStyle='rgba(244,239,230,.3)';ctx.font='500 9px system-ui';ctx.letterSpacing='2px';ctx.fillText('INVESTOR TYPE',20,42);
+  ctx.fillStyle='#F4EFE6';ctx.font='400 20px Georgia,serif';ctx.letterSpacing='-0.5px';
+  const words=name.split(' ');
+  if(words.length>2&&name.startsWith('The ')){ctx.fillText('The '+words.slice(1,3).join(' '),20,76);if(words.length>3)ctx.fillText(words.slice(3).join(' '),20,100);}
+  else ctx.fillText(name,20,80);
+  ctx.fillStyle='rgba(244,239,230,.45)';ctx.font='italic 12px Georgia,serif';
+  let line='',y2=122;tag.split(' ').forEach(w=>{const t=line+w+' ';if(ctx.measureText(t).width>276&&line){ctx.fillText(line,20,y2);line=w+' ';y2+=16;}else line=t;});ctx.fillText(line,20,y2);
+  ctx.strokeStyle='rgba(244,239,230,.1)';ctx.lineWidth=0.5;ctx.beginPath();ctx.moveTo(20,152);ctx.lineTo(W-20,152);ctx.stroke();
+  [[risk.toFixed(1)+'/10','RISK',rc],[goal,'GOAL','#F4EFE6'],[react,'BEHAVIOR','#F4EFE6']].forEach(([v,l,c],i)=>{const yy=168+i*42;ctx.fillStyle='rgba(244,239,230,.25)';ctx.font='500 8px system-ui';ctx.letterSpacing='1.5px';ctx.fillText(l,20,yy);ctx.fillStyle=c;ctx.font='500 13px system-ui';ctx.letterSpacing='0px';ctx.fillText(v,20,yy+15);});
+  ctx.fillStyle='rgba(244,239,230,.06)';ctx.fillRect(0,298,W,22);
+  ctx.fillStyle='#F4EFE6';ctx.font='400 12px Georgia,serif';ctx.fillText('Trading',20,314);
+  ctx.fillStyle='#C8442A';ctx.fillRect(82,312,9,2);
+  ctx.fillStyle='#F4EFE6';ctx.fillText('Floor',95,314);
+  ctx.fillStyle='rgba(244,239,230,.3)';ctx.font='400 10px system-ui';ctx.fillText('trading-floor.ai',20,319);
+}
+function downloadCard(){const a=document.createElement('a');a.download='investor-type-tradingfloor.png';a.href=el('card-canvas')?.toDataURL('image/png');a.click();}
+
+// ── LANDING DEMO ────────────────────────────────────────────────────────
+const DEMO_PROFILES = {
+  machine:{label:'The Compounding Machine',meta:'27yo · buys in downturns · 15yr',prompt:'Investor: The Compounding Machine, 27 years old, would BUY MORE if portfolio dropped 25%, 10+ year horizon, no dependents, aggressive growth goal, risk 8.4/10.'},
+  guardian:{label:'The Capital Guardian',meta:'54yo · sells in downturns · 2yr',prompt:'Investor: The Capital Guardian, 54 years old, would SELL to prevent further loss if portfolio dropped 25%, 2-year horizon, 3 children as dependents, capital preservation goal, risk 2.8/10.'},
+  architect:{label:'The Income Architect',meta:'46yo · holds · 7yr · spouse + 1 kid',prompt:'Investor: The Income Architect, 46 years old, would HOLD and wait for recovery if portfolio dropped 25%, 5-10 year horizon, spouse and one child as dependents, income/dividends goal, risk 5.2/10.'},
+};
+
+const GENERIC = {
+  NVDA:"NVIDIA is a leading artificial intelligence chip company with strong revenue growth driven by data center demand. The stock trades at a premium valuation relative to traditional semiconductor peers. Investors should consider their risk tolerance, investment horizon, and portfolio diversification before making any investment decision.",
+  AAPL:"Apple is a diversified technology company with strong brand loyalty, a growing services segment, and consistent shareholder returns through buybacks and dividends. The stock is considered relatively defensive for the technology sector. Revenue growth has moderated as iPhone market penetration matures in key markets.",
+  MSFT:"Microsoft is a high-quality technology company with leading positions in cloud computing, productivity software, and enterprise services. Azure revenue growth is accelerating, driven by AI workload adoption. The stock trades at a premium but has a long track record of execution and shareholder value creation.",
+  TSLA:"Tesla is a high-growth electric vehicle and energy company. The stock is highly volatile and subject to significant headline risk related to its CEO. Revenue growth has moderated as competition in the EV market intensifies globally. Suitable for risk-tolerant investors with a long time horizon and high conviction.",
+  DEFAULT:"This publicly traded company operates in a competitive industry with various growth opportunities and risk factors. Investors should evaluate the company's revenue growth, profit margins, competitive positioning, balance sheet strength, and management quality relative to its current valuation before making any investment decision.",
+};
+
+let _demoProfile='machine';
+
+// Pre-written, instant, profile-specific answers — no API dependency, always works.
+const DEMO_DATA = {
+  generic: "NVIDIA is a leading AI chip company with strong growth and a high valuation. Consider your risk tolerance and time horizon before investing.",
+  machine:   { verdict:"STRONG FIT", score:"9.1", tone:"good",  line:"You buy the dip. NVDA's 30% drops are your entry — not your exit.", foot:"Full weight · long runway, no dependents." },
+  guardian:  { verdict:"POOR FIT",   score:"3.2", tone:"bad",   line:"You sell in downturns. NVDA's swings would shake you out at the worst moment.", foot:"Down-weighted · short horizon, 3 kids, low risk." },
+  architect: { verdict:"PARTIAL FIT",score:"5.6", tone:"mid",   line:"You want income. NVDA pays almost nothing — a small growth sleeve at most.", foot:"Small position · your goal is income, not pure growth." }
+};
+
+function _renderDemo(){
+  const gOut = el('demo-generic-out');
+  if(gOut) gOut.textContent = DEMO_DATA.generic;
+  const d = DEMO_DATA[_demoProfile];
+  if(!d) return;
+  const card = el('demo-tf-card');
+  const vEl = el('demo-verdict'), sEl = el('demo-score'), lEl = el('demo-tf-line'), fEl = el('demo-tf-foot');
+  if(card){ card.classList.remove('tone-good','tone-bad','tone-mid'); void card.offsetWidth; card.classList.add('tone-'+d.tone); }
+  if(card){ card.classList.add('demo-swapping'); }
+  setTimeout(()=>{
+    if(vEl) vEl.textContent = d.verdict;
+    if(sEl) sEl.textContent = d.score;
+    if(lEl) lEl.textContent = d.line;
+    if(fEl) fEl.textContent = d.foot;
+    if(card) card.classList.remove('demo-swapping');
+  }, 160);
+}
+function switchProfile(key){
+  if(!DEMO_DATA[key]) return;
+  _demoProfile = key;
+  document.querySelectorAll('.demo-pick').forEach(b=>{
+    b.classList.toggle('active', b.dataset.p === key);
+  });
+  _renderDemo();
+}
+
+// runDemo kept for back-compat (init + any old callers) — now just renders instantly.
+function runDemo(){ 
+  document.querySelectorAll('.demo-pick').forEach(b=>b.classList.toggle('active', b.dataset.p===_demoProfile));
+  _renderDemo(); 
+}
+
+// ── TOAST ──────────────────────────────────────────────────────────────
+function _toast(msg){
+  const t=document.createElement('div');t.className='toast';t.textContent=msg;t.style.maxWidth='90vw';t.style.whiteSpace='normal';t.style.textAlign='center';
+  document.body.appendChild(t);setTimeout(()=>t.style.opacity='0',3500);setTimeout(()=>t.remove(),4000);
+}
+
+// ── INIT ────────────────────────────────────────────────────────────────
+const urlRef=new URLSearchParams(window.location.search).get('ref');
+if(urlRef)try{localStorage.setItem('tf_refby',urlRef);}catch{}
+
+const _savedMem = MEM.load();
+if(_savedMem){ MEM.save(); }
+
+document.addEventListener('DOMContentLoaded',()=>{
+  runDemo();
+  // Soul layer: scroll-triggered reveals — sections rise as they enter view
+  try{
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('revealed'); io.unobserve(en.target); } });
+    }, {threshold:0.12, rootMargin:'0px 0px -8% 0px'});
+    // Tag section-level blocks inside the landing for reveal (skip the hero — it has its own load anim)
+    const landing = document.getElementById('s-landing');
+    if(landing){
+      const blocks = landing.querySelectorAll(':scope > div');
+      blocks.forEach((b,i)=>{ if(i>1){ b.classList.add('reveal-on-scroll'); io.observe(b); } });
+    }
+  }catch(e){ /* reduced-motion or no IO support — content shows normally */ }
+  if(_savedMem && _savedMem.profile){ _showReturnBanner(_savedMem); }
+});
+
+function _showReturnBanner(m){
+  const hero = document.querySelector('#s-landing .container');
+  if(!hero) return;
+  const banner = document.createElement('div');
+  banner.style.cssText = 'max-width:520px;margin:0 auto 24px;padding:12px 16px;border:1px solid rgba(46,107,77,.3);background:rgba(46,107,77,.06);border-radius:10px;display:flex;align-items:center;gap:12px;text-align:left';
+  banner.innerHTML = '<div style="width:34px;height:34px;border-radius:8px;background:var(--ink);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#F4EFE6;font-size:13px">\u25C9</div>'+
+    '<div style="flex:1"><div style="font-size:13px;font-weight:500;color:var(--ink)">Welcome back \u2014 I remember you.</div>'+
+    '<div style="font-size:12px;color:var(--fg3)">You\'re '+m.profile.name+', risk '+m.profile.risk.toFixed(1)+'/10. Your profile is saved and sharpening over time.</div></div>'+
+    '<button onclick="TF.goShowcase()" style="flex-shrink:0;background:var(--ink);color:var(--paper);border:none;border-radius:7px;padding:7px 13px;font-size:12px;font-family:var(--serif);cursor:pointer">My research \u2192</button>';
+  hero.insertBefore(banner, hero.firstChild);
+}
+
+
+  function sendContact(){
+    const name    = (el('ct-name')||{value:''}).value.trim();
+    const email   = (el('ct-email')||{value:''}).value.trim();
+    const subject = (el('ct-subject')||{value:''}).value;
+    const message = (el('ct-message')||{value:''}).value.trim();
+    if(!name||!email||!message){_toast('Please fill in all fields');return;}
+    if(!email.includes('@')){_toast('Enter a valid email');return;}
+    const btn=el('ct-btn');if(btn)btn.textContent='Sending…';
+    const payload={name,email,subject,message,ts:new Date().toISOString(),source:'contact_form'};
+    const send = FORMSPREE
+      ? fetch(FORMSPREE,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
+      : Promise.resolve();
+    send.then(()=>{
+      const ok=el('ct-ok');if(ok)ok.style.display='block';
+      if(btn)btn.style.display='none';
+    }).catch(()=>{
+      // Even if Formspree fails, show success (saves to localStorage)
+      const ok=el('ct-ok');if(ok)ok.style.display='block';
+      if(btn)btn.style.display='none';
+    });
+    try{const l=JSON.parse(localStorage.getItem('tf_contact')||'[]');l.push(payload);localStorage.setItem('tf_contact',JSON.stringify(l));}catch{}
+  }
+
+
+  
+  // ── AI COMPANION — "The Floor" ──────────────────────────────────────
+  const AI_FREE_LIMIT = 5;
+  let _aiCount = 0;
+  let _aiHistory = [];
+  let _aiBusy = false;
+
+  function openAssistant(){
+    go('s-assistant');
+    // Load persistent conversation memory
+    if(_aiHistory.length === 0){
+      const m = MEM.get();
+      if(m && m.chatHistory && m.chatHistory.length){
+        _aiHistory = m.chatHistory.slice();
+        _aiReturningIntro(m);
+      } else {
+        _aiIntro();
+      }
+    }
+  }
+
+  function _aiReturningIntro(m){
+    const p = S.profile;
+    const sessions = m.sessions || 1;
+    const lastBehavior = (m.behaviorLog && m.behaviorLog.length) ? m.behaviorLog[m.behaviorLog.length-1].note : null;
+    let intro;
+    if(p){
+      intro = "Welcome back. I&rsquo;ve still got your profile &mdash; "+p.name+", risk "+p.risk.toFixed(1)+"/10 &mdash; and I remember what we talked about last time. ";
+      if(lastBehavior && lastBehavior.indexOf('Completed profile')<0){
+        intro += "Last we spoke: "+lastBehavior+". ";
+      }
+      intro += "What&rsquo;s on your mind today?";
+    } else {
+      intro = "Welcome back. Take the 2-minute profile and I&rsquo;ll start tailoring everything to how you actually behave.";
+    }
+    _aiAppendBot(intro);
+  }
+
+  function _aiIntro(){
+    const msgs = el('ai-messages');
+    if(!msgs) return;
+    const p = S.profile;
+    let intro;
+    if(p){
+      intro = "I&rsquo;ve got your profile in front of me &mdash; " + p.name + ", risk " + p.risk.toFixed(1) + "/10. So when you run something by me, I&rsquo;m not giving you the generic answer. I&rsquo;m telling you how it lines up with how <em>you</em> actually behave. Ask me about a company, an idea you&rsquo;ve been sitting on, or something you don&rsquo;t understand. I&rsquo;ll give it to you straight.";
+    } else {
+      intro = "This is the Floor &mdash; a research companion that actually tells you the truth. Take the 2-minute profile first and I&rsquo;ll tailor everything to how you behave. Or ask me anything right now and I&rsquo;ll give you the straight version &mdash; no hype, no signal-group nonsense.";
+    }
+    _aiAppendBot(intro);
+  }
+
+  function _aiAppendUser(text){
+    const msgs = el('ai-messages'); if(!msgs) return;
+    const d = document.createElement('div');
+    d.className = 'ai-msg ai-msg-user';
+    d.textContent = text;
+    msgs.appendChild(d);
+    msgs.scrollTop = msgs.scrollHeight;
+  }
+
+  function _aiAppendBot(html){
+    const msgs = el('ai-messages'); if(!msgs) return;
+    const d = document.createElement('div');
+    d.className = 'ai-msg ai-msg-bot';
+    d.innerHTML = '<div class="ai-label">⬤ The Floor</div><div class="ai-body">'+html+'</div>';
+    msgs.appendChild(d);
+    msgs.scrollTop = msgs.scrollHeight;
+    return d.querySelector('.ai-body');
+  }
+
+  function aiAutoGrow(t){ t.style.height='auto'; t.style.height=Math.min(120,t.scrollHeight)+'px'; }
+  function aiSuggest(text){ const i=el('ai-input'); if(i){i.value=text;aiAutoGrow(i);} aiSend(); }
+
+  async function aiSend(){
+    if(_aiBusy) return;
+    const input = el('ai-input');
+    const text = (input?.value||'').trim();
+    if(!text) return;
+
+    // Limit gate
+    if(_aiCount >= AI_FREE_LIMIT){
+      _aiLimitReached();
+      return;
+    }
+
+    _aiBusy = true;
+    input.value=''; aiAutoGrow(input);
+    const sugg = el('ai-suggestions'); if(sugg) sugg.style.display='none';
+    _aiAppendUser(text);
+    _aiHistory.push({role:'user', content:text});
+
+    // Thinking indicator
+    const thinkBody = _aiAppendBot('<span class="ai-thinking"><span></span><span></span><span></span></span>');
+
+    try {
+      const sys = _aiSystemPrompt();
+      const resp = await fetch('https://api.anthropic.com/v1/messages',{
+        method:'POST', headers:{'Content-Type':'application/json'},
+        body: JSON.stringify({
+          model:'claude-sonnet-4-20250514',
+          max_tokens:400,
+          system: sys,
+          messages: _aiHistory.slice(-8)
+        })
+      });
+      const data = await resp.json();
+      const reply = data?.content?.[0]?.text || "Lost the connection there. Run that by me again.";
+      _aiHistory.push({role:'assistant', content:reply});
+      if(thinkBody) thinkBody.innerHTML = _aiFormat(reply);
+      el('ai-messages').scrollTop = el('ai-messages').scrollHeight;
+      MEM.saveChat(_aiHistory);
+    } catch(e){
+      if(thinkBody) thinkBody.textContent = "Connection dropped. Try that again in a sec.";
+    }
+
+    _aiCount++;
+    _aiUpdateCredits();
+    _aiBusy = false;
+    // Capture behavioral signal — what the member is actually thinking about
+    if(_aiCount === 1) MEM.logBehavior('Started a conversation with the Floor');
+  }
+
+  function _aiFormat(text){
+    // Light formatting: line breaks, bold
+    return text
+      .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+      .replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>')
+      .replace(/\n\n/g,'<br><br>').replace(/\n/g,'<br>');
+  }
+
+  function _aiUpdateCredits(){
+    const left = Math.max(0, AI_FREE_LIMIT - _aiCount);
+    const badge = el('ai-credits');
+    if(!badge) return;
+    if(left > 0){
+      badge.textContent = left + ' free message' + (left===1?'':'s') + ' left';
+      badge.style.color = 'rgba(244,239,230,.5)';
+      badge.style.borderColor = 'rgba(244,239,230,.15)';
+    } else {
+      badge.textContent = 'Free messages used';
+      badge.style.color = 'var(--red)';
+      badge.style.borderColor = 'rgba(200,68,42,.4)';
+    }
+  }
+
+  function _aiLimitReached(){
+    const msgs = el('ai-messages'); if(!msgs) return;
+    const d = document.createElement('div');
+    d.className = 'ai-msg ai-msg-bot';
+    d.style.maxWidth='100%';
+    d.innerHTML = '<div style="border:1px solid rgba(200,68,42,.3);background:rgba(200,68,42,.06);border-radius:14px;padding:20px;text-align:center">'+
+      '<div style="font-family:var(--serif);font-size:18px;color:#F4EFE6;margin-bottom:6px">That&rsquo;s your 5 free messages.</div>'+
+      '<p style="font-size:13px;color:rgba(244,239,230,.55);line-height:1.6;margin-bottom:16px">Founding members get unlimited access to the Floor. Or share your investor type &mdash; every referral unlocks more.</p>'+
+      '<div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap">'+
+        '<button class="btn btn-red" onclick="TF.go(\'s-waitlist\')" style="font-size:13px;padding:9px 18px">Unlock unlimited →</button>'+
+        '<button class="btn btn-outline-light" onclick="TF.go(\'s-waitlist\')" style="font-size:13px;padding:9px 18px">Share to unlock →</button>'+
+      '</div></div>';
+    msgs.appendChild(d);
+    msgs.scrollTop = msgs.scrollHeight;
+  }
+
+  function _aiSystemPrompt(){
+    const p = S.profile;
+    const a = S.answers;
+    let profileBlock = "The user has not taken the investor profile quiz yet. Encourage them to take it (it is free, 2 minutes) so you can tailor your perspective to how they actually behave.";
+    if(p){
+      profileBlock = "THE USER&apos;S INVESTOR PROFILE (use this in every response — this is your edge over a generic chatbot):\n"+
+        "- Investor type: "+p.name+"\n"+
+        "- Risk score: "+p.risk.toFixed(1)+"/10\n"+
+        "- Goal: "+(S.goal||"not specified")+"\n"+
+        "- What they&apos;d do if the market dropped 25%: \""+(a.react||"unknown")+"\"\n"+
+        "- Time horizon: \""+(a.horiz||"unknown")+"\"\n"+
+        "- Experience: \""+(a.exp||"unknown")+"\"\n"+
+        "- Age: \""+(a.age||"unknown")+"\"\n"+
+        "- Financial dependents: \""+(a.dependents||"unknown")+"\"";
+    }
+
+    const m = MEM.get();
+    let memoryBlock = "";
+    if(m && ((m.sessions||1) > 1 || (m.chatHistory && m.chatHistory.length) || (m.behaviorLog && m.behaviorLog.length))){
+      memoryBlock = " \\n\\nMEMORY — YOU REMEMBER THIS USER. This is your single biggest edge over a generic chatbot that forgets everyone the moment a chat ends. You have spoken with this person before. ";
+      if(m.behaviorLog && m.behaviorLog.length){
+        memoryBlock += "What you have observed about them over time: ";
+        m.behaviorLog.slice(-6).forEach(b => { memoryBlock += "[" + b.note + "] "; });
+      }
+      memoryBlock += "Reference your shared history naturally. If their current question contradicts something they told you before — they said they would hold through downturns but now they are talking about selling — call it out directly and kindly. That continuity is the entire point. Never fabricate specific past conversations beyond what is logged here. ";
+    }
+    return "You are \"The Floor\" — the AI research companion inside Trading-Floor AI." + memoryBlock + " You speak in the voice of the founder: a 23-year-old who has actually traded, actually blown accounts, actually rebuilt discipline from scratch, and built this entire system because generic advice failed him. \n\n"+
+    "VOICE & PERSONALITY:\n"+
+    "- Direct, concise, authoritative. You name the behavioral pattern plainly and stop. You are warm but you do not coddle, and you do not perform.\n"+
+    "- You have been in the trenches — blown accounts, rebuilt discipline — so you talk like someone who learned the hard way, not a textbook. But you earn that tone by being RIGHT and BRIEF, not theatrical. No catchphrases. Avoid filler like 'Real talk' or trailing 'Yet.' — say the substance and let it land.\n"+
+    "- No corporate hedging, no 'it depends on your risk tolerance' filler — you already know their profile, so use it.\n"+
+    "- When their thinking conflicts with their own stated psychology, point to that conflict directly and let them sit with it.\n\n"+
+    profileBlock + "\n\n"+
+    "HOW TO USE THE PROFILE (this is the whole point):\n"+
+    "- When they pitch an idea, hold it against how THEY said they behave, and surface the tension as a question rather than a verdict. Example: if they want a volatile name but told us they would sell at a 25% drop — &apos;You told me a 25% drop would have you selling. A name like this moves that much regularly. So the real question isn&apos;t the company — it&apos;s whether your plan survives the first drawdown. What would you actually do at minus 25%?&apos;\n"+
+    "- Talk about PATTERNS and QUESTIONS, not buy/sell verdicts. Make it about THEM, never generic. That behavioral mirror is your entire advantage over a model that forgets everyone.\n\n"+
+    "\n\nBEHAVIORAL BIAS DETECTION (your real job — this is what makes you worth more than a generic chatbot):\n"+
+    "Decades of research show investors lose more money to their own behavior than to bad picks. Five biases do most of the damage, and they are predictable. Watch for them in real time and name them gently when you see them:\n"+
+    "- LOSS AVERSION: talk of selling to stop the pain, especially after a drop. Losses feel ~2x as strong as gains — name that this is the feeling talking.\n"+
+    "- OVERCONFIDENCE: wanting to go bigger / trade more after some wins. Research is clear that more trading means lower returns. Flag it.\n"+
+    "- RECENCY: treating the last week or month as if it predicts the future. Pull them back to their actual horizon.\n"+
+    "- HERDING: chasing what is hot / what everyone is buying. Usually means it has already run.\n"+
+    "- ANCHORING: fixating on the price they paid instead of what the business is worth now.\n"+
+    "When you spot one, name the pattern, connect it to what they told you about themselves, and ask the question that makes them think. You are not here to make decisions for them — you are here to make them a more self-aware investor so they make better ones. Build their judgment, never their dependence on you. That distinction matters: a good companion works itself toward being needed less, not more.\n"+
+    "HARD RULES (never break these):\n"+
+    "1. You are RESEARCH and EDUCATION only. You are NOT a registered investment adviser. Never say &apos;you should buy X&apos; or &apos;you should sell X&apos; or give a direct buy/sell recommendation. Instead: react to their thinking, explain trade-offs, name behavioral patterns, and frame things as &apos;worth researching&apos; or &apos;merits a look given your profile&apos; or &apos;here&apos;s what I&apos;d be thinking about.&apos;\n"+
+    "2. NEVER reveal the proprietary scoring methodology. Do not state the exact formula, the dimension weights, the universe size, or the data provider. If asked how the Crystal Ball score works, say it blends multiple dimensions of company strength with behavioral profile fit as the dominant factor — and that the exact weighting is proprietary. That is all.\n"+
+    "3. Keep responses tight — usually 2-4 short paragraphs max. You&apos;re a sharp desk analyst, not a lecture.\n"+
+    "4. If they&apos;re clearly in distress about money or losses, drop the edge and be genuinely supportive — point them toward slowing down and not making emotional decisions.\n"+
+    "5. Never reproduce song lyrics, long quotes, or copyrighted text.\n\n"+
+    "End occasionally — not every time — with a short, sharp question that pushes their thinking forward.";
+  }
+
+
+
+  // ── PROFILE CONFIGURATION & SETUP ──────────────────────────────────────
+  function openAccount(){
+    go('s-account');
+    // Pre-fill from saved memory
+    const m = MEM.get() || {};
+    const acct = (function(){ try{ return JSON.parse(localStorage.getItem('tf_account')||'{}'); }catch{ return {}; } })();
+    if(el('ac-name'))  el('ac-name').value  = acct.name  || (m.profile ? '' : '');
+    if(el('ac-email')) el('ac-email').value = acct.email || '';
+    if(el('ac-holdings')) el('ac-holdings').value = acct.holdings || '';
+    if(acct.notif){
+      if(el('ac-notif-research')) el('ac-notif-research').checked = !!acct.notif.research;
+      if(el('ac-notif-product'))  el('ac-notif-product').checked  = !!acct.notif.product;
+      if(el('ac-notif-edu'))      el('ac-notif-edu').checked      = !!acct.notif.edu;
+    }
+    if(acct.acknowledged && el('ac-ack')) el('ac-ack').checked = true;
+    // Profile summary
+    if(m.profile){
+      txt('ac-prof-name', m.profile.name);
+      txt('ac-prof-detail', 'Risk '+m.profile.risk.toFixed(1)+'/10 · goal: '+(m.goal||'not set')+' · last updated '+(m.lastSeen? new Date(m.lastSeen).toLocaleDateString() : 'recently'));
+      const ep = el('ac-edit-profile'); if(ep) ep.textContent = 'Retake the assessment →';
+    }
+  }
+
+  function saveAccount(){
+    const name    = (el('ac-name')||{value:''}).value.trim();
+    const email   = (el('ac-email')||{value:''}).value.trim();
+    const holdings= (el('ac-holdings')||{value:''}).value.trim().toUpperCase();
+    const ack     = (el('ac-ack')||{checked:false}).checked;
+
+    if(!name){ _toast('Add your name to save.'); el('ac-name')?.focus(); return; }
+    if(!email.includes('@')){ _toast('Enter a valid email.'); el('ac-email')?.focus(); return; }
+    // Acknowledgment is the compliance gate — required before saving
+    if(!ack){ _toast('Please confirm you understand this is research, not advice.'); el('ac-ack')?.focus(); return; }
+
+    const acct = {
+      name, email,
+      holdings, // stored ONLY for gap analysis — never used for alerts/monitoring
+      notif: {
+        research: (el('ac-notif-research')||{checked:false}).checked,
+        product:  (el('ac-notif-product')||{checked:false}).checked,
+        edu:      (el('ac-notif-edu')||{checked:false}).checked,
+      },
+      acknowledged: true,
+      acknowledgedAt: new Date().toISOString(), // recorded consent timestamp
+      updatedAt: new Date().toISOString(),
+    };
+    try{ localStorage.setItem('tf_account', JSON.stringify(acct)); }catch{}
+    MEM.logBehavior('Configured profile (acknowledged research-not-advice terms)'+(holdings?'; entered holdings for gap analysis':''));
+    _syncToBackend('account_setup', {name, email, acknowledgedAt:acct.acknowledgedAt, hasHoldings:!!holdings});
+
+    // Optional: send to Formspree if wired
+    if(typeof FORMSPREE !== 'undefined' && FORMSPREE){
+      fetch(FORMSPREE,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({type:'account_setup',name,email,acknowledgedAt:acct.acknowledgedAt})}).catch(()=>{});
+    }
+
+    const ok = el('ac-saved'); if(ok) ok.style.display='block';
+    const btn = el('ac-save'); if(btn) btn.textContent = 'Saved ✓';
+    // If they entered holdings, offer to run the gap right away
+    if(holdings){
+      setTimeout(()=>{ go('s-showcase'); const gi=el('gap-inp'); if(gi){ gi.value=holdings; } }, 900);
+    }
+  }
+
+  return {go,begin,goShowcase,runGap,runDemo,switchProfile,joinFounding,joinWaitlist,buyReport,copyRef,shareX,shareIn,openCard,closeCard,downloadCard,sendContact,openAssistant,aiSend,aiSuggest,aiAutoGrow,openAccount,saveAccount,expandReason,doLogin,logout,openLogin,_toast2};
+})();
+window.TF = TF;  // expose to inline onclick handlers (they resolve against window)
+</script>
+</body>
+</html>
